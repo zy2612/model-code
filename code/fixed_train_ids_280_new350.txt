@@ -1,0 +1,280 @@
+slice_064
+slice_047
+slice_152
+slice_009
+slice_010
+WX (9)
+slice_137
+slice_240
+slice_059
+slice_193
+slice_143
+15
+slice_126
+slice_006
+slice_234
+slice_248
+slice_215
+slice_088
+slice_084
+WX (27)
+WX (19)
+slice_022
+slice_109
+slice_070
+slice_074
+slice_251
+WX (20)
+slice_242
+clean_sample_0024
+slice_209
+clean_sample_0009
+slice_041
+slice_014
+slice_119
+slice_026
+slice_065
+slice_176
+slice_018
+slice_131
+clean_sample_0017
+32
+slice_157
+slice_241
+slice_246
+slice_165
+slice_102
+slice_182
+clean_sample_0032
+23
+slice_123
+slice_127
+WX (34)
+slice_115
+17
+WX (18)
+slice_007
+slice_138
+slice_053
+slice_106
+slice_185
+slice_135
+slice_110
+slice_244
+slice_008
+slice_051
+slice_045
+clean_sample_0034
+slice_164
+slice_068
+clean_sample_0014
+slice_122
+clean_sample_0007
+slice_056
+slice_090
+clean_sample_0004
+slice_186
+slice_057
+slice_141
+slice_079
+clean_sample_0006
+slice_125
+slice_166
+slice_101
+slice_005
+slice_212
+slice_073
+slice_168
+2
+slice_039
+slice_177
+slice_024
+WX (12)
+WX (36)
+WX (23)
+slice_037
+WX (10)
+WX (15)
+27
+WX (13)
+slice_233
+slice_236
+slice_238
+slice_104
+slice_222
+clean_sample_0012
+slice_199
+slice_089
+slice_191
+slice_198
+WX (35)
+slice_016
+slice_028
+slice_140
+slice_121
+slice_204
+8
+WX (25)
+slice_162
+slice_092
+26
+slice_214
+slice_153
+slice_025
+clean_sample_0035
+WX (14)
+slice_081
+slice_226
+slice_247
+WX (8)
+clean_sample_0016
+WX (21)
+slice_012
+slice_124
+slice_150
+WX (29)
+4
+slice_161
+slice_149
+14
+slice_017
+clean_sample_0015
+slice_159
+slice_023
+WX (1)
+clean_sample_0029
+slice_011
+slice_145
+WX (7)
+slice_003
+slice_132
+slice_000
+clean_sample_0020
+WX (26)
+clean_sample_0023
+slice_036
+slice_061
+slice_105
+slice_147
+slice_187
+slice_015
+slice_144
+slice_111
+slice_142
+clean_sample_0013
+slice_052
+slice_103
+slice_071
+slice_048
+slice_093
+WX (24)
+slice_077
+slice_033
+clean_sample_0005
+slice_094
+slice_087
+slice_224
+clean_sample_0036
+7
+slice_201
+slice_062
+slice_239
+clean_sample_0019
+slice_174
+slice_171
+slice_049
+slice_097
+slice_172
+slice_154
+slice_091
+slice_066
+slice_072
+slice_155
+slice_188
+slice_232
+slice_223
+slice_108
+slice_029
+clean_sample_0008
+slice_245
+34
+slice_058
+clean_sample_0028
+slice_030
+slice_179
+slice_163
+slice_031
+slice_002
+slice_208
+slice_173
+slice_118
+31
+WX (6)
+slice_190
+12
+slice_133
+slice_034
+slice_004
+slice_194
+WX (11)
+slice_156
+10
+slice_139
+clean_sample_0002
+slice_001
+clean_sample_0026
+WX (32)
+slice_096
+slice_148
+slice_069
+clean_sample_0031
+WX (3)
+WX (2)
+slice_129
+slice_181
+slice_054
+slice_227
+slice_113
+slice_200
+9
+slice_114
+slice_189
+slice_082
+WX (17)
+16
+slice_076
+slice_249
+slice_169
+slice_218
+slice_195
+clean_sample_0025
+slice_107
+slice_250
+slice_044
+slice_192
+slice_237
+24
+WX (28)
+slice_158
+WX (16)
+slice_112
+WX (33)
+WX (4)
+slice_046
+slice_228
+slice_042
+slice_027
+slice_043
+slice_038
+slice_202
+clean_sample_0003
+slice_035
+slice_086
+clean_sample_0033
+slice_167
+slice_060
+slice_206
+slice_197
+11
+slice_217
+slice_120

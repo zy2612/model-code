@@ -1,0 +1,3536 @@
+{
+  "schema": "SEGMENT_NEW350_FIXED_SPLIT_V1",
+  "total": 350,
+  "train": 280,
+  "val": 70,
+  "seed": 3407,
+  "images_dir": "D:\\MTLUnet\\images",
+  "masks_dir": "D:\\MTLUnet\\masks",
+  "train_ids": [
+    "slice_064",
+    "slice_047",
+    "slice_152",
+    "slice_009",
+    "slice_010",
+    "WX (9)",
+    "slice_137",
+    "slice_240",
+    "slice_059",
+    "slice_193",
+    "slice_143",
+    "15",
+    "slice_126",
+    "slice_006",
+    "slice_234",
+    "slice_248",
+    "slice_215",
+    "slice_088",
+    "slice_084",
+    "WX (27)",
+    "WX (19)",
+    "slice_022",
+    "slice_109",
+    "slice_070",
+    "slice_074",
+    "slice_251",
+    "WX (20)",
+    "slice_242",
+    "clean_sample_0024",
+    "slice_209",
+    "clean_sample_0009",
+    "slice_041",
+    "slice_014",
+    "slice_119",
+    "slice_026",
+    "slice_065",
+    "slice_176",
+    "slice_018",
+    "slice_131",
+    "clean_sample_0017",
+    "32",
+    "slice_157",
+    "slice_241",
+    "slice_246",
+    "slice_165",
+    "slice_102",
+    "slice_182",
+    "clean_sample_0032",
+    "23",
+    "slice_123",
+    "slice_127",
+    "WX (34)",
+    "slice_115",
+    "17",
+    "WX (18)",
+    "slice_007",
+    "slice_138",
+    "slice_053",
+    "slice_106",
+    "slice_185",
+    "slice_135",
+    "slice_110",
+    "slice_244",
+    "slice_008",
+    "slice_051",
+    "slice_045",
+    "clean_sample_0034",
+    "slice_164",
+    "slice_068",
+    "clean_sample_0014",
+    "slice_122",
+    "clean_sample_0007",
+    "slice_056",
+    "slice_090",
+    "clean_sample_0004",
+    "slice_186",
+    "slice_057",
+    "slice_141",
+    "slice_079",
+    "clean_sample_0006",
+    "slice_125",
+    "slice_166",
+    "slice_101",
+    "slice_005",
+    "slice_212",
+    "slice_073",
+    "slice_168",
+    "2",
+    "slice_039",
+    "slice_177",
+    "slice_024",
+    "WX (12)",
+    "WX (36)",
+    "WX (23)",
+    "slice_037",
+    "WX (10)",
+    "WX (15)",
+    "27",
+    "WX (13)",
+    "slice_233",
+    "slice_236",
+    "slice_238",
+    "slice_104",
+    "slice_222",
+    "clean_sample_0012",
+    "slice_199",
+    "slice_089",
+    "slice_191",
+    "slice_198",
+    "WX (35)",
+    "slice_016",
+    "slice_028",
+    "slice_140",
+    "slice_121",
+    "slice_204",
+    "8",
+    "WX (25)",
+    "slice_162",
+    "slice_092",
+    "26",
+    "slice_214",
+    "slice_153",
+    "slice_025",
+    "clean_sample_0035",
+    "WX (14)",
+    "slice_081",
+    "slice_226",
+    "slice_247",
+    "WX (8)",
+    "clean_sample_0016",
+    "WX (21)",
+    "slice_012",
+    "slice_124",
+    "slice_150",
+    "WX (29)",
+    "4",
+    "slice_161",
+    "slice_149",
+    "14",
+    "slice_017",
+    "clean_sample_0015",
+    "slice_159",
+    "slice_023",
+    "WX (1)",
+    "clean_sample_0029",
+    "slice_011",
+    "slice_145",
+    "WX (7)",
+    "slice_003",
+    "slice_132",
+    "slice_000",
+    "clean_sample_0020",
+    "WX (26)",
+    "clean_sample_0023",
+    "slice_036",
+    "slice_061",
+    "slice_105",
+    "slice_147",
+    "slice_187",
+    "slice_015",
+    "slice_144",
+    "slice_111",
+    "slice_142",
+    "clean_sample_0013",
+    "slice_052",
+    "slice_103",
+    "slice_071",
+    "slice_048",
+    "slice_093",
+    "WX (24)",
+    "slice_077",
+    "slice_033",
+    "clean_sample_0005",
+    "slice_094",
+    "slice_087",
+    "slice_224",
+    "clean_sample_0036",
+    "7",
+    "slice_201",
+    "slice_062",
+    "slice_239",
+    "clean_sample_0019",
+    "slice_174",
+    "slice_171",
+    "slice_049",
+    "slice_097",
+    "slice_172",
+    "slice_154",
+    "slice_091",
+    "slice_066",
+    "slice_072",
+    "slice_155",
+    "slice_188",
+    "slice_232",
+    "slice_223",
+    "slice_108",
+    "slice_029",
+    "clean_sample_0008",
+    "slice_245",
+    "34",
+    "slice_058",
+    "clean_sample_0028",
+    "slice_030",
+    "slice_179",
+    "slice_163",
+    "slice_031",
+    "slice_002",
+    "slice_208",
+    "slice_173",
+    "slice_118",
+    "31",
+    "WX (6)",
+    "slice_190",
+    "12",
+    "slice_133",
+    "slice_034",
+    "slice_004",
+    "slice_194",
+    "WX (11)",
+    "slice_156",
+    "10",
+    "slice_139",
+    "clean_sample_0002",
+    "slice_001",
+    "clean_sample_0026",
+    "WX (32)",
+    "slice_096",
+    "slice_148",
+    "slice_069",
+    "clean_sample_0031",
+    "WX (3)",
+    "WX (2)",
+    "slice_129",
+    "slice_181",
+    "slice_054",
+    "slice_227",
+    "slice_113",
+    "slice_200",
+    "9",
+    "slice_114",
+    "slice_189",
+    "slice_082",
+    "WX (17)",
+    "16",
+    "slice_076",
+    "slice_249",
+    "slice_169",
+    "slice_218",
+    "slice_195",
+    "clean_sample_0025",
+    "slice_107",
+    "slice_250",
+    "slice_044",
+    "slice_192",
+    "slice_237",
+    "24",
+    "WX (28)",
+    "slice_158",
+    "WX (16)",
+    "slice_112",
+    "WX (33)",
+    "WX (4)",
+    "slice_046",
+    "slice_228",
+    "slice_042",
+    "slice_027",
+    "slice_043",
+    "slice_038",
+    "slice_202",
+    "clean_sample_0003",
+    "slice_035",
+    "slice_086",
+    "clean_sample_0033",
+    "slice_167",
+    "slice_060",
+    "slice_206",
+    "slice_197",
+    "11",
+    "slice_217",
+    "slice_120"
+  ],
+  "val_ids": [
+    "WX (30)",
+    "slice_021",
+    "slice_019",
+    "slice_085",
+    "slice_219",
+    "slice_175",
+    "25",
+    "slice_170",
+    "slice_134",
+    "slice_098",
+    "slice_136",
+    "slice_196",
+    "slice_040",
+    "slice_178",
+    "slice_099",
+    "clean_sample_0010",
+    "slice_083",
+    "slice_116",
+    "slice_117",
+    "slice_211",
+    "slice_203",
+    "slice_213",
+    "slice_180",
+    "slice_230",
+    "clean_sample_0022",
+    "slice_225",
+    "WX (22)",
+    "slice_063",
+    "3",
+    "slice_013",
+    "slice_243",
+    "slice_128",
+    "slice_075",
+    "slice_221",
+    "clean_sample_0018",
+    "WX (31)",
+    "clean_sample_0027",
+    "clean_sample_0030",
+    "1",
+    "slice_216",
+    "slice_130",
+    "slice_146",
+    "slice_160",
+    "6",
+    "slice_220",
+    "clean_sample_0001",
+    "slice_095",
+    "slice_151",
+    "slice_067",
+    "slice_235",
+    "slice_207",
+    "slice_229",
+    "slice_231",
+    "slice_020",
+    "slice_210",
+    "slice_055",
+    "slice_184",
+    "slice_078",
+    "slice_100",
+    "5",
+    "13",
+    "slice_183",
+    "slice_032",
+    "clean_sample_0021",
+    "slice_080",
+    "slice_205",
+    "WX (5)",
+    "slice_050",
+    "clean_sample_0000",
+    "clean_sample_0011"
+  ],
+  "train_sha256": "a2d910eea8c3266e4859080acd6b6d671d14ccd3291334ab73ac06e8ac827b55",
+  "val_sha256": "7017664533f13588ab00c5600a3ab712daf7ea8f7ccff8554b66902cc582ed8b",
+  "paired_records": [
+    {
+      "id": "1",
+      "image": "D:\\MTLUnet\\images\\1.png",
+      "mask": "D:\\MTLUnet\\masks\\1.png",
+      "image_sha256": "debe3aa78fa87eca0a65bf17c8487daed2eb732b79204c318c14d69d6418e3ff",
+      "mask_sha256": "dd66a324d70bc501256a99a4a64a938f45fa4f551f2d6543c25ee31b4e7e9011",
+      "image_bytes": 278023,
+      "mask_bytes": 15958
+    },
+    {
+      "id": "10",
+      "image": "D:\\MTLUnet\\images\\10.png",
+      "mask": "D:\\MTLUnet\\masks\\10.png",
+      "image_sha256": "5a0c5963a5b1b963875088a632798680c23e4acddb9e7f394f8724891411920f",
+      "mask_sha256": "2a12a3868e91e96cd5d29be37c0e3f8fb96e8794acfe0b4d634182acd81d7148",
+      "image_bytes": 328378,
+      "mask_bytes": 8631
+    },
+    {
+      "id": "11",
+      "image": "D:\\MTLUnet\\images\\11.png",
+      "mask": "D:\\MTLUnet\\masks\\11.png",
+      "image_sha256": "c17515dd54cf4598e2fbc5b812c7be32f4c090f21d11204f9c3a05b91659d295",
+      "mask_sha256": "99526d041370bf802ded7560337f1ed4333303534f2233cf7e3cc68a23428bcd",
+      "image_bytes": 429439,
+      "mask_bytes": 18237
+    },
+    {
+      "id": "12",
+      "image": "D:\\MTLUnet\\images\\12.png",
+      "mask": "D:\\MTLUnet\\masks\\12.png",
+      "image_sha256": "264f92fb75e339e746812f6c92d796d0208f446925e931092d0df6fb63d87d71",
+      "mask_sha256": "6dd0539f518af1950c1107347ae4f35dee5a9d888bdbcd98c452590bdef5f5ed",
+      "image_bytes": 249256,
+      "mask_bytes": 17842
+    },
+    {
+      "id": "13",
+      "image": "D:\\MTLUnet\\images\\13.png",
+      "mask": "D:\\MTLUnet\\masks\\13.png",
+      "image_sha256": "3c926ea910577bc1e8c6658e9e79e1b307bcdccafc96d8483a161b670edc5a1f",
+      "mask_sha256": "0c0057a81b73b6a1719eae2ec4dc011d1b656a4195e3b501a772727f9eb8f631",
+      "image_bytes": 33925,
+      "mask_bytes": 63653
+    },
+    {
+      "id": "14",
+      "image": "D:\\MTLUnet\\images\\14.png",
+      "mask": "D:\\MTLUnet\\masks\\14.png",
+      "image_sha256": "e30a293543d9dc75eb4c37f510b6345ef64cc1da25d901721ff0b40344118af0",
+      "mask_sha256": "b31c90aca8ace48d705b5004e512b50da0271e7b09fad8b2531bf6ca0a149708",
+      "image_bytes": 36182,
+      "mask_bytes": 112956
+    },
+    {
+      "id": "15",
+      "image": "D:\\MTLUnet\\images\\15.jpg",
+      "mask": "D:\\MTLUnet\\masks\\15.png",
+      "image_sha256": "085dadc0eae536f1cac5cee0776345f0f5a691f8c8e335446a1b8c060451aa15",
+      "mask_sha256": "c1ac25d6bcf494a6565dab5cc1b7955c85ca12f0248a3801a01d374d6f81166c",
+      "image_bytes": 43777,
+      "mask_bytes": 9241
+    },
+    {
+      "id": "16",
+      "image": "D:\\MTLUnet\\images\\16.jpg",
+      "mask": "D:\\MTLUnet\\masks\\16.png",
+      "image_sha256": "e1fe403622f8546404c2003a9498348429d2b80d52ba2541466f55b25ae222aa",
+      "mask_sha256": "7867fd18225ca009590f70cdc367d4f0d7eaedd24d42edceab4e3509a2c3907e",
+      "image_bytes": 44325,
+      "mask_bytes": 9613
+    },
+    {
+      "id": "17",
+      "image": "D:\\MTLUnet\\images\\17.jpg",
+      "mask": "D:\\MTLUnet\\masks\\17.png",
+      "image_sha256": "fb30d1d91c76dce070fecf4568b8125ad5129ea5c8cf6bd28f9101e55b2a2c2f",
+      "mask_sha256": "76d9da614c9ca6427891e782c06b4f65b3dfc7d69f28597811f1a19a7d235a7a",
+      "image_bytes": 40363,
+      "mask_bytes": 9299
+    },
+    {
+      "id": "2",
+      "image": "D:\\MTLUnet\\images\\2.png",
+      "mask": "D:\\MTLUnet\\masks\\2.png",
+      "image_sha256": "7353463422be931c2ff4cfb77e689dedabab54b8eb468c30f3d6aaf1aada5c9f",
+      "mask_sha256": "13c59fa4b5223bd678dce0c9f84c38de8aa6c585b291e2ddb02876d57093cef8",
+      "image_bytes": 225932,
+      "mask_bytes": 9191
+    },
+    {
+      "id": "23",
+      "image": "D:\\MTLUnet\\images\\23.jpg",
+      "mask": "D:\\MTLUnet\\masks\\23.png",
+      "image_sha256": "b3d04a2ce8ee6c7550113e098552a22d750b37feed5e61d07480742af937941b",
+      "mask_sha256": "10cfd7c9c4f5dd59849246fd782a1a2075c6fef0fae1646555f38d2329c35fad",
+      "image_bytes": 54300,
+      "mask_bytes": 8239
+    },
+    {
+      "id": "24",
+      "image": "D:\\MTLUnet\\images\\24.jpg",
+      "mask": "D:\\MTLUnet\\masks\\24.png",
+      "image_sha256": "9c5e0581b71fb72dad5138df596e2ac7d44d90c4ed24981bed56d62df2ee36a8",
+      "mask_sha256": "10542b53f3f8d570a864e4d87a51943836840cfb6cab8e303e1b4fde71b377ad",
+      "image_bytes": 52194,
+      "mask_bytes": 8144
+    },
+    {
+      "id": "25",
+      "image": "D:\\MTLUnet\\images\\25.jpg",
+      "mask": "D:\\MTLUnet\\masks\\25.png",
+      "image_sha256": "e9dde2bff10daf1fbf6e7b0628101ad5474660ab89f5b7974d435b41e5658e17",
+      "mask_sha256": "dcf63f3847306f89f09fe36ab658df78bc30d83b37dc30b0b6ad877777213f7c",
+      "image_bytes": 45814,
+      "mask_bytes": 9033
+    },
+    {
+      "id": "26",
+      "image": "D:\\MTLUnet\\images\\26.jpg",
+      "mask": "D:\\MTLUnet\\masks\\26.png",
+      "image_sha256": "11e6a542f54ef8ca110c12951063f6eff43862c3b37dce939c8a0e4aeffba7b5",
+      "mask_sha256": "2a5aba22a614761ae04a129680b38c45a0763d9536aa67eef93ee58b5dcd70cd",
+      "image_bytes": 39784,
+      "mask_bytes": 8501
+    },
+    {
+      "id": "27",
+      "image": "D:\\MTLUnet\\images\\27.jpg",
+      "mask": "D:\\MTLUnet\\masks\\27.png",
+      "image_sha256": "72524472f9c594313e125c4fd90f56eafaa5a5704fccafa65b6342a4de962f59",
+      "mask_sha256": "a3163b3232c2862ba10a6f670aa271486459d87a10af18d2d3111a7734f4cae7",
+      "image_bytes": 48357,
+      "mask_bytes": 7007
+    },
+    {
+      "id": "3",
+      "image": "D:\\MTLUnet\\images\\3.png",
+      "mask": "D:\\MTLUnet\\masks\\3.png",
+      "image_sha256": "e56b84c54523bc15273fa2280f599ba9c7a08d020e372260289a29ecd7879a10",
+      "mask_sha256": "7c9a661b38db2eff2602815a24e2a1608c46ce1b96730d6eefbd3fb7ca69b1e9",
+      "image_bytes": 208378,
+      "mask_bytes": 10067
+    },
+    {
+      "id": "31",
+      "image": "D:\\MTLUnet\\images\\31.png",
+      "mask": "D:\\MTLUnet\\masks\\31.png",
+      "image_sha256": "f52f4549d89728d75dbefb8e6facba07eea1b1b457169714226617dfabfe75ae",
+      "mask_sha256": "931ec68bae402a3d705028fe4d51e60087703d34251d8b3efc3551e1cdd93dcf",
+      "image_bytes": 358539,
+      "mask_bytes": 129754
+    },
+    {
+      "id": "32",
+      "image": "D:\\MTLUnet\\images\\32.png",
+      "mask": "D:\\MTLUnet\\masks\\32.png",
+      "image_sha256": "b549e313248ab1792d1f3fbc8dfeedd93ee097c198289c8a702fba1006aca1e7",
+      "mask_sha256": "84a82a95aaf2465564a8bd726e3d74102468be831d188231135635a65273517e",
+      "image_bytes": 380946,
+      "mask_bytes": 117908
+    },
+    {
+      "id": "34",
+      "image": "D:\\MTLUnet\\images\\34.png",
+      "mask": "D:\\MTLUnet\\masks\\34.png",
+      "image_sha256": "2023a3b2d315fd2da2599b46f4440871e3c0d84398fed81d012ba3460a77c5a1",
+      "mask_sha256": "432b1abbbc88d31f3d5f77a61fbc5ecb880e88df17856d535c31c3269d5b467d",
+      "image_bytes": 304456,
+      "mask_bytes": 10199
+    },
+    {
+      "id": "4",
+      "image": "D:\\MTLUnet\\images\\4.png",
+      "mask": "D:\\MTLUnet\\masks\\4.png",
+      "image_sha256": "d5c13424b4c3e317551bb87ba0bb42c116b6b9d1232195d603bb6b8ea6c4b37e",
+      "mask_sha256": "73be90aa4566c2454fb05a789a7a1fcb1fe8c8f750905ad6c9348932c2fd003a",
+      "image_bytes": 232637,
+      "mask_bytes": 14258
+    },
+    {
+      "id": "5",
+      "image": "D:\\MTLUnet\\images\\5.png",
+      "mask": "D:\\MTLUnet\\masks\\5.png",
+      "image_sha256": "a2ea0b81e195cbb16689cf4ca1d391eeaa85f3ffeec6c6ab26e75e36f1d51103",
+      "mask_sha256": "9c268cb24adbdfc79b805a552c9ce30558975ddf985bb238c298fa270e1f2593",
+      "image_bytes": 410057,
+      "mask_bytes": 14926
+    },
+    {
+      "id": "6",
+      "image": "D:\\MTLUnet\\images\\6.png",
+      "mask": "D:\\MTLUnet\\masks\\6.png",
+      "image_sha256": "c43385a03705a82618be27311009b2edaa6add49265d88095e12ef413aa7104f",
+      "mask_sha256": "28ba4103bcffab472784a811334942212356d2f4593f49ab445f83435230e206",
+      "image_bytes": 212683,
+      "mask_bytes": 9499
+    },
+    {
+      "id": "7",
+      "image": "D:\\MTLUnet\\images\\7.png",
+      "mask": "D:\\MTLUnet\\masks\\7.png",
+      "image_sha256": "2477050d03983e45977e165b5bfeb15dea828489d61cf0ddff36a8ed6b3f3c9b",
+      "mask_sha256": "3cdd0f8ff204cbe85b915c566efbe726954a4454b506878aa67f7d19e001123b",
+      "image_bytes": 268590,
+      "mask_bytes": 15488
+    },
+    {
+      "id": "8",
+      "image": "D:\\MTLUnet\\images\\8.png",
+      "mask": "D:\\MTLUnet\\masks\\8.png",
+      "image_sha256": "a57a3991905d132ed2b6eb7ad2e194dfdedf0500bae4f385e5566d130d2e403b",
+      "mask_sha256": "96ced0a4973d8d3e62d9afe8386402d5319487ba9c421b212959d75bb0249ce4",
+      "image_bytes": 248370,
+      "mask_bytes": 6597
+    },
+    {
+      "id": "9",
+      "image": "D:\\MTLUnet\\images\\9.png",
+      "mask": "D:\\MTLUnet\\masks\\9.png",
+      "image_sha256": "014c98b976a5ba75921d5e18db0fac2c1acf8ec632cbf8a7de24b678a25a331c",
+      "mask_sha256": "71acabfafc316bcb56d6e3d35ed859ccf7c3dd0416db47421fe1adac0e1dca72",
+      "image_bytes": 219978,
+      "mask_bytes": 8558
+    },
+    {
+      "id": "clean_sample_0000",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0000.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0000.png",
+      "image_sha256": "a4c46e139e6c39cf0d26f9a4d19b47c38e7c78669b810cca5e2e4257a2c31d11",
+      "mask_sha256": "94f5176959cc3a8a2f853166984538ed296e4335ddab1f358ed1a44f0fbd30ac",
+      "image_bytes": 89364,
+      "mask_bytes": 16343
+    },
+    {
+      "id": "clean_sample_0001",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0001.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0001.png",
+      "image_sha256": "199c17a3843c107c76024cc7a000ad2d47a2981fc906a57d00d1f6388c33aee5",
+      "mask_sha256": "20f356663fd1c851e7c66f529073b5900ebdb9e34b5834e67a5139e5ec761de3",
+      "image_bytes": 80860,
+      "mask_bytes": 15016
+    },
+    {
+      "id": "clean_sample_0002",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0002.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0002.png",
+      "image_sha256": "b7d13906d188dbeaaf1cce6011d1432d6b58d396f54468414c55b3115a5b4cf9",
+      "mask_sha256": "197160c4d7053752d24fff1a870a094b9221b81a7372d2c39564b638f8a7d1e5",
+      "image_bytes": 82802,
+      "mask_bytes": 15400
+    },
+    {
+      "id": "clean_sample_0003",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0003.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0003.png",
+      "image_sha256": "6bc9b5252a180416cc47a4d9f8c6198a9ef17010cf58b167b128d929df2498be",
+      "mask_sha256": "b6c2f2675390672591b5772fc79b6ac10dbc61ab7de291d0d8acd5548a0b016c",
+      "image_bytes": 93120,
+      "mask_bytes": 16987
+    },
+    {
+      "id": "clean_sample_0004",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0004.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0004.png",
+      "image_sha256": "2020a3da25e61af27b504eca135e402d9393fade527235ed8cc0bc660f244f9c",
+      "mask_sha256": "b9aaedc61d52d0c8a6b5e2cfc1771aab8c69db612c5e206868e72981cfd79b4b",
+      "image_bytes": 85462,
+      "mask_bytes": 15565
+    },
+    {
+      "id": "clean_sample_0005",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0005.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0005.png",
+      "image_sha256": "6e2fb7828bcd0ac46c667d79f2cfb90d594fef1dd124fa439d81009bc6abf8b1",
+      "mask_sha256": "2a2128f13743d20b7b6a78734997c107b5fcb955a9db49a8de7cf9db6ec5683b",
+      "image_bytes": 78379,
+      "mask_bytes": 14722
+    },
+    {
+      "id": "clean_sample_0006",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0006.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0006.png",
+      "image_sha256": "209eca95dfb6ff6854cf592aa9c39107d4573071a4adc63b8306112a0f2af2d8",
+      "mask_sha256": "fce8acc84042aa406f79efa46d714683603aaa2c006d38214e6cb3f258a8a6cd",
+      "image_bytes": 84389,
+      "mask_bytes": 15618
+    },
+    {
+      "id": "clean_sample_0007",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0007.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0007.png",
+      "image_sha256": "00703cca49b153c0004801fb224f57e43de97e48b4a46f6f0996590f7dfe0f79",
+      "mask_sha256": "537260ca82d2f84bc415b53e25a82a63750b2aec30ec7a2df173a2f0b359203f",
+      "image_bytes": 81870,
+      "mask_bytes": 15327
+    },
+    {
+      "id": "clean_sample_0008",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0008.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0008.png",
+      "image_sha256": "6a1a8cef42e3b09446d35a9d0f96151b1fdfda8bb5cf43a955ce3e1120ad02b5",
+      "mask_sha256": "71185ed40ccff66692c76e697dd74d903cf9c3ed71c6c2eb01218a8794a2ce24",
+      "image_bytes": 75563,
+      "mask_bytes": 14351
+    },
+    {
+      "id": "clean_sample_0009",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0009.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0009.png",
+      "image_sha256": "14d7107e0aa8677e5b01d4da2277975462aa697778ae43b0f364f2f227240781",
+      "mask_sha256": "63b07db75cd4a2d197bbdfce5baf0db1922d1ef991d4fe9279bb510cfd60d604",
+      "image_bytes": 93597,
+      "mask_bytes": 16811
+    },
+    {
+      "id": "clean_sample_0010",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0010.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0010.png",
+      "image_sha256": "99bcada4116ee19debb36c9f88c455417f0db4d43fa2f3caa40521db9cab802d",
+      "mask_sha256": "24a74aeeb0610e12c71ee1e48ff0c5833c6da1f04dbc526fedb3f04005cf05a7",
+      "image_bytes": 102176,
+      "mask_bytes": 18351
+    },
+    {
+      "id": "clean_sample_0011",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0011.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0011.png",
+      "image_sha256": "b23e4cc4c4d10fea8f90d6fec22237a3738f15dbd578c96ea7faab4f93723143",
+      "mask_sha256": "bd22b6456a3a9f26d508362a911a8cd784ce71ef19bfeead42d634287d4186e7",
+      "image_bytes": 100370,
+      "mask_bytes": 17991
+    },
+    {
+      "id": "clean_sample_0012",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0012.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0012.png",
+      "image_sha256": "de4c3bbafb615a5633020b7bfe749453ed96e237dc8d1e3d76666ab3767d6acc",
+      "mask_sha256": "aef09ba4b891b66b695c9a5ecf0525818e21c935be3ce9f6819b06dabbc78b83",
+      "image_bytes": 73771,
+      "mask_bytes": 13635
+    },
+    {
+      "id": "clean_sample_0013",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0013.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0013.png",
+      "image_sha256": "ac5289d05b18d65017fb8bd7507edfa795a3e727eb51e4a3850ca918547e797b",
+      "mask_sha256": "73251e4f32d769d951cd3d0a9322bc8a92b92ff15a0731f9ff49fcb887b03305",
+      "image_bytes": 89230,
+      "mask_bytes": 16253
+    },
+    {
+      "id": "clean_sample_0014",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0014.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0014.png",
+      "image_sha256": "1b68e85b852e13226032d0f4aca8df2653d7c7bbd91a4b5a43face24c5e7d45b",
+      "mask_sha256": "de4e4c6b8fd27831061ec981b2874bd045c7e585aca0abb67a0cab2389d08b36",
+      "image_bytes": 76399,
+      "mask_bytes": 14480
+    },
+    {
+      "id": "clean_sample_0015",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0015.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0015.png",
+      "image_sha256": "d003ac7a07c85c8222f773a312bdba05b4d4a7e69ca760d670a90b8267145a56",
+      "mask_sha256": "1945e4f4757237b51c8ee4172a26e002bc0db6447270358bcdf382688e6398a9",
+      "image_bytes": 77722,
+      "mask_bytes": 14352
+    },
+    {
+      "id": "clean_sample_0016",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0016.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0016.png",
+      "image_sha256": "9bea4adfdd53878604faa9f25d13adf90d119bffeb82284b5e269c965d1363e7",
+      "mask_sha256": "10275ad5667b38c4a88cbc3082783ddaeceb03a566015164a0c0a014bc18c323",
+      "image_bytes": 80104,
+      "mask_bytes": 14955
+    },
+    {
+      "id": "clean_sample_0017",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0017.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0017.png",
+      "image_sha256": "fcfd2da4c6e17737d05c7d5e1d7708807c30055fadb98e30db90c42070a320e3",
+      "mask_sha256": "1e416091483ae32748ec557c05b81d010254a259cc30a9c98a6e1a9ad08db415",
+      "image_bytes": 100209,
+      "mask_bytes": 18104
+    },
+    {
+      "id": "clean_sample_0018",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0018.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0018.png",
+      "image_sha256": "1298f2083ed480a630c91b9dcb4ed2f6781419903cd23aa54b1f36453503835f",
+      "mask_sha256": "37f41786d311836259ad7f9da41433c3182f0713538c40b3f62f6f10dd8460aa",
+      "image_bytes": 94284,
+      "mask_bytes": 17106
+    },
+    {
+      "id": "clean_sample_0019",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0019.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0019.png",
+      "image_sha256": "215418fbb08668e9f75c97d8fc5ddb83de05f00c412e29e7cc8647748e880cee",
+      "mask_sha256": "b1d8fe4eb7e102c6444c7c0eadc38b29b45eb1e6e4d75f70bee8de33c875b482",
+      "image_bytes": 100151,
+      "mask_bytes": 17834
+    },
+    {
+      "id": "clean_sample_0020",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0020.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0020.png",
+      "image_sha256": "0edb3b8e9074a714092bbd17c47b754e31c3b59464c254f672554b13ba49265b",
+      "mask_sha256": "57c1393cf5acec63f1c6d40fef7f71c9a37bbb1df66bdb1cef5c4aa174ae325c",
+      "image_bytes": 85732,
+      "mask_bytes": 15767
+    },
+    {
+      "id": "clean_sample_0021",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0021.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0021.png",
+      "image_sha256": "70b1d0245addc5c384c147a1b693ed19120b6d38dd8de1883e1fa0f6c7e2b1ea",
+      "mask_sha256": "be0cafc9cddb5e359073604dc2a0171ccd0e411e034717ccccf2733525671cbb",
+      "image_bytes": 85319,
+      "mask_bytes": 15705
+    },
+    {
+      "id": "clean_sample_0022",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0022.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0022.png",
+      "image_sha256": "27def35c55c6f53200bed3446a7cbceffed654b6ea731332e4026f5b5fabc9e7",
+      "mask_sha256": "d24b36ffe382f589d95f8efd8cbcde83a2188bd7113b8d07636886e6e3504cf9",
+      "image_bytes": 100037,
+      "mask_bytes": 17860
+    },
+    {
+      "id": "clean_sample_0023",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0023.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0023.png",
+      "image_sha256": "dcc39ddd1c12c9a7ed72d321fce20d3423270d20e03767fb75d750dc56fec6fc",
+      "mask_sha256": "d7e56c0ffb2303c816c4a1d92117e532bbadc9016b3a1cc9688c5223b6e8a95f",
+      "image_bytes": 85479,
+      "mask_bytes": 15895
+    },
+    {
+      "id": "clean_sample_0024",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0024.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0024.png",
+      "image_sha256": "ea7d2df61f34efcdbda39be1fe79b6fe1883a1802c300b75322a0c47ddaafc88",
+      "mask_sha256": "2eec8ef7a871eb99088610e37ab16864fa4f1298b4a7871811294e9ce9e7c0b4",
+      "image_bytes": 99767,
+      "mask_bytes": 17864
+    },
+    {
+      "id": "clean_sample_0025",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0025.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0025.png",
+      "image_sha256": "cbbef5f1ae54a011f9d0cfc4a093dd53751008beb2e8f49da5c5eb501921ae34",
+      "mask_sha256": "cdf3287968086b3bd227aa2e8ab7282946568d2e162123badd96ae648264ae65",
+      "image_bytes": 75374,
+      "mask_bytes": 14139
+    },
+    {
+      "id": "clean_sample_0026",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0026.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0026.png",
+      "image_sha256": "23491097a9d08795b7cf37dc8fc8be636ed9327a34e9ecf296841c4f5bb36a57",
+      "mask_sha256": "96abe33c3e871a06e830eff22bc88ed4fc4183ff09ff17b7a6592a17f7537a49",
+      "image_bytes": 78351,
+      "mask_bytes": 14547
+    },
+    {
+      "id": "clean_sample_0027",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0027.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0027.png",
+      "image_sha256": "2142bce75a17754bd5c5bfe69e67159363f33f8e39f3209f35bdd5658e4803bd",
+      "mask_sha256": "dd6bd1c45082de63edebffe48250b8b0b6aa832c273df70327a161f5b2ff4855",
+      "image_bytes": 103925,
+      "mask_bytes": 18709
+    },
+    {
+      "id": "clean_sample_0028",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0028.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0028.png",
+      "image_sha256": "4ac7a080829fae37796dcab2a7c451d5fb713f4d2b7b8533b1190c7c93d55eea",
+      "mask_sha256": "de36c2b2f23c1384b9c28caa6d38488418fe824f4d2da0295f773d63ddb6aa56",
+      "image_bytes": 96216,
+      "mask_bytes": 17645
+    },
+    {
+      "id": "clean_sample_0029",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0029.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0029.png",
+      "image_sha256": "35b73bfd432b736265da95e440b79c9f71cc592c8a1ec3708d98ad389e994661",
+      "mask_sha256": "e3e48ba170b44e57c82b2e0186fd423e9bb9029860a309e8e201a5d944ff6846",
+      "image_bytes": 101415,
+      "mask_bytes": 18451
+    },
+    {
+      "id": "clean_sample_0030",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0030.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0030.png",
+      "image_sha256": "5a5e36f29769bfa017b089438272fa08e3edbd86e59fc0d5ffffb093725447fc",
+      "mask_sha256": "46df0c7fe466a3f4d8ad919c27a4473da464dd8a0cb781973fe53451a28b3bc3",
+      "image_bytes": 82203,
+      "mask_bytes": 15289
+    },
+    {
+      "id": "clean_sample_0031",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0031.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0031.png",
+      "image_sha256": "bb916b5b9e2febe61bad3a04279bb06152ab5950fd5f064e56651b5092a8d875",
+      "mask_sha256": "64ff7656d3d4b7b125ab64cbe0961c30d011138e4d95dcc338fcfe1f56c348a4",
+      "image_bytes": 101888,
+      "mask_bytes": 18149
+    },
+    {
+      "id": "clean_sample_0032",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0032.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0032.png",
+      "image_sha256": "7cee34cd2ff7bf12503ed081755316e74a2d82159a6732314dd0504786e9e79d",
+      "mask_sha256": "e3ac708b7485f3a8e13578a102974e448cbfb850acca477301737af0e72bf343",
+      "image_bytes": 74524,
+      "mask_bytes": 14022
+    },
+    {
+      "id": "clean_sample_0033",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0033.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0033.png",
+      "image_sha256": "7ed9e0fcf692b31e4363801cacb77e6275729fb334d99eddd0b64125bab37a0e",
+      "mask_sha256": "d7f08b9d5906679855265cc9957b4b88d101051544a36a85cc9202e5170ab31f",
+      "image_bytes": 100050,
+      "mask_bytes": 18084
+    },
+    {
+      "id": "clean_sample_0034",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0034.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0034.png",
+      "image_sha256": "0f56bafd47b31c53ed8c0ed5469d7e947505692897e9cfd4929b9792f5f58ece",
+      "mask_sha256": "7a57468c49ba818cf3751f136eded5b6f41cfd72b24cb6e86ea0efee2f013be8",
+      "image_bytes": 85623,
+      "mask_bytes": 15694
+    },
+    {
+      "id": "clean_sample_0035",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0035.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0035.png",
+      "image_sha256": "ca3c4ba455c8b7d4b22aebb30c22a54423c5be43fd6bbbd8d714ab43e669c2f2",
+      "mask_sha256": "1d2c9a49cd38a8d7d449a812e51be1e1555093ca000cf7afe126eed2ac16508b",
+      "image_bytes": 91714,
+      "mask_bytes": 16682
+    },
+    {
+      "id": "clean_sample_0036",
+      "image": "D:\\MTLUnet\\images\\clean_sample_0036.png",
+      "mask": "D:\\MTLUnet\\masks\\clean_sample_0036.png",
+      "image_sha256": "9b25904e41b785cf0a997f59f9d896df161618303dd78f56e13b130cb27d081a",
+      "mask_sha256": "5d574838188ce186ef80cb3d4b2c95eb30468ef01a4c3821defba982b4967ffa",
+      "image_bytes": 84465,
+      "mask_bytes": 15295
+    },
+    {
+      "id": "slice_000",
+      "image": "D:\\MTLUnet\\images\\slice_000.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_000.png",
+      "image_sha256": "f8d8db0e2f23fea648d0e68bfe2024f6db37db996a6492958f38db8edb7b345e",
+      "mask_sha256": "08038ece03c0b7de01a459e3a82e492e92add1c232e30b32f534f13f7e851ddc",
+      "image_bytes": 206587,
+      "mask_bytes": 20096
+    },
+    {
+      "id": "slice_001",
+      "image": "D:\\MTLUnet\\images\\slice_001.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_001.png",
+      "image_sha256": "301d8563d50d607392b0735cfd308668ac7c55f059c823ac395eddb4ea357c62",
+      "mask_sha256": "249f2e1d976c1e99c2c3f6e292dc53052eb430f3dc61516834c0e7e43eb74384",
+      "image_bytes": 208394,
+      "mask_bytes": 20244
+    },
+    {
+      "id": "slice_002",
+      "image": "D:\\MTLUnet\\images\\slice_002.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_002.png",
+      "image_sha256": "26b2cfcbc2ed1f618de099089a1240be8b5f0d82d7ad3fda448243cc3e549ca5",
+      "mask_sha256": "3a098495fd76959b0d1ee571e98d06fe155075d78f74d75a4d953596177161f7",
+      "image_bytes": 211260,
+      "mask_bytes": 20315
+    },
+    {
+      "id": "slice_003",
+      "image": "D:\\MTLUnet\\images\\slice_003.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_003.png",
+      "image_sha256": "a4497fb61cbba4a7dbeaf61b143ca1f18924992a9fbc9cf94dc39881755327d4",
+      "mask_sha256": "92902614a032d10330312b6a48d87c37ab6281fe84d0b8da743c00d0bf4b885a",
+      "image_bytes": 207801,
+      "mask_bytes": 19966
+    },
+    {
+      "id": "slice_004",
+      "image": "D:\\MTLUnet\\images\\slice_004.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_004.png",
+      "image_sha256": "858c0715edd2ff95cc8071459520525014605a40a58a69130df165d289c650e0",
+      "mask_sha256": "fc1a0b6ff13425fb9e28e054969574dbfac6a6a207d89a406b2c105349b9869d",
+      "image_bytes": 205691,
+      "mask_bytes": 20017
+    },
+    {
+      "id": "slice_005",
+      "image": "D:\\MTLUnet\\images\\slice_005.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_005.png",
+      "image_sha256": "8088dc0ea99cd043428f1afd134bd6081f938761c887b51ea364cefeb25c1df1",
+      "mask_sha256": "321e754b2207ac28d5608589aae1f0569c25dcaedf6e58b7cb69b56c909b5e43",
+      "image_bytes": 218196,
+      "mask_bytes": 20080
+    },
+    {
+      "id": "slice_006",
+      "image": "D:\\MTLUnet\\images\\slice_006.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_006.png",
+      "image_sha256": "dfff8151afe92ff463002c60b51196c75c1b5b2e8ffe3a3609b4ffbb010c81f6",
+      "mask_sha256": "28a45661ad676d010f60b1711dc609dd92dda92c74b1a686e39526d224aacdaa",
+      "image_bytes": 212137,
+      "mask_bytes": 20140
+    },
+    {
+      "id": "slice_007",
+      "image": "D:\\MTLUnet\\images\\slice_007.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_007.png",
+      "image_sha256": "c663752f28f2d6760a2983a9775dd8755718b9ce335b0b185f88907de16b252e",
+      "mask_sha256": "e5ec95a4b28d1bd62c10a1bc837bfdaced11df761f938bb40b420a68aa3cc5d2",
+      "image_bytes": 204165,
+      "mask_bytes": 20409
+    },
+    {
+      "id": "slice_008",
+      "image": "D:\\MTLUnet\\images\\slice_008.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_008.png",
+      "image_sha256": "9dcb62f986b1ccddd2604ed375fd7044822f1dcf13a6397bf00b54242c927ab9",
+      "mask_sha256": "8cf7e4c57552488445868bdc0db698788cef7b4ae7d6e0d141eac8fd00a7a80b",
+      "image_bytes": 205163,
+      "mask_bytes": 20279
+    },
+    {
+      "id": "slice_009",
+      "image": "D:\\MTLUnet\\images\\slice_009.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_009.png",
+      "image_sha256": "04ea82a335bc5c8182bd886984710fe542c5eb3be8dba74f0aede89472a3271d",
+      "mask_sha256": "eca62c15530d68f84a0bf4e1101b0d0e74c9a6450ec7eb9fa3ef78985b1422c4",
+      "image_bytes": 198507,
+      "mask_bytes": 20545
+    },
+    {
+      "id": "slice_010",
+      "image": "D:\\MTLUnet\\images\\slice_010.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_010.png",
+      "image_sha256": "6e113752d8d9469a95311210657f80e250c6f4de3b2ca86e7962deb255f0b369",
+      "mask_sha256": "189a6028d4e14b0d87b6ad62257f3ebedb7875885f7e3b3aeb27f1f317fc9072",
+      "image_bytes": 217555,
+      "mask_bytes": 20506
+    },
+    {
+      "id": "slice_011",
+      "image": "D:\\MTLUnet\\images\\slice_011.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_011.png",
+      "image_sha256": "8c6ae9b369f301347b71a34b43d0d6a4f84b7cf198e1bbc7e239d2d31684dc55",
+      "mask_sha256": "f2c661b5d9fadf05392a3c6027e9e85e7d49e67a3e82bfa0b59df7de6bf552af",
+      "image_bytes": 219682,
+      "mask_bytes": 20536
+    },
+    {
+      "id": "slice_012",
+      "image": "D:\\MTLUnet\\images\\slice_012.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_012.png",
+      "image_sha256": "73cd7cb758c7006b0136f5aebabc743a7c22d633964edc050a8746e435ef437f",
+      "mask_sha256": "c50e7c1356633675b5f4d0036cce1ab88d60bbe778d0bcc1d83619aadf0d020f",
+      "image_bytes": 206372,
+      "mask_bytes": 20391
+    },
+    {
+      "id": "slice_013",
+      "image": "D:\\MTLUnet\\images\\slice_013.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_013.png",
+      "image_sha256": "fa8333ced22b783aba4f65f0e30fd72cbd3193b4eb810b76359776fdeae861eb",
+      "mask_sha256": "72df979c471b39779ceeca130c2f77c023bfa3c1526f1a8f19d67919565f2516",
+      "image_bytes": 222346,
+      "mask_bytes": 20732
+    },
+    {
+      "id": "slice_014",
+      "image": "D:\\MTLUnet\\images\\slice_014.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_014.png",
+      "image_sha256": "1cb3bf5a514a35eec3397f58538d74ec70ecb52d8887341b2f1acae7bb4c1587",
+      "mask_sha256": "2ac6d70749e049e545f84f082d55fe39649da56471b4422ebeb80165c4df3dac",
+      "image_bytes": 213045,
+      "mask_bytes": 20916
+    },
+    {
+      "id": "slice_015",
+      "image": "D:\\MTLUnet\\images\\slice_015.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_015.png",
+      "image_sha256": "68569ca037b257329f50db390cd227923bd0664a7dedc21727a36e3a0f83ff15",
+      "mask_sha256": "effa8a70c2af68b5216758f58b415a872302b20ef237d8148f81d8d4ff41aed8",
+      "image_bytes": 216942,
+      "mask_bytes": 20787
+    },
+    {
+      "id": "slice_016",
+      "image": "D:\\MTLUnet\\images\\slice_016.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_016.png",
+      "image_sha256": "5f022c999cc9f9508b1916deedabf85910bfb0f9cca430058b37a056e374ad37",
+      "mask_sha256": "99871626f94d50db454894cd17068f501dbebc5162e3c72e4ec4fb3c66d81ede",
+      "image_bytes": 220148,
+      "mask_bytes": 20374
+    },
+    {
+      "id": "slice_017",
+      "image": "D:\\MTLUnet\\images\\slice_017.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_017.png",
+      "image_sha256": "ba1c8c1bfd3e2727b0a22e8b7caec25258b6257189fe5ecf2eb38440ea51cddd",
+      "mask_sha256": "d1fb6da529a8c85a366dd33ac69c339243d007ca1141ade71a167573b0670af6",
+      "image_bytes": 219496,
+      "mask_bytes": 20211
+    },
+    {
+      "id": "slice_018",
+      "image": "D:\\MTLUnet\\images\\slice_018.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_018.png",
+      "image_sha256": "231b0fdfa3612d5131031d6372deda63095e6bd675a63b198aec5203f1861981",
+      "mask_sha256": "32bae34eeb5c27d17b7b2393ca8bdab9bbf2de511a93f52f3950d7a37b29cdaa",
+      "image_bytes": 218606,
+      "mask_bytes": 20101
+    },
+    {
+      "id": "slice_019",
+      "image": "D:\\MTLUnet\\images\\slice_019.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_019.png",
+      "image_sha256": "dd030032ed0422df0d3dec44543ae219e7adbafea76d98329f37ff2033be4acf",
+      "mask_sha256": "47ee6f93657bf4150f1546c166568c35f18d12e224e17cb4f17c493d3d8e5413",
+      "image_bytes": 209592,
+      "mask_bytes": 20108
+    },
+    {
+      "id": "slice_020",
+      "image": "D:\\MTLUnet\\images\\slice_020.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_020.png",
+      "image_sha256": "63103ee2ced5f75656e2f42e69a65826296aff899d35c5261045838da2ca53ad",
+      "mask_sha256": "cfcaee7ae3655d8b936caee589b93b0caba737e63f939c5a6372e8bb6044ae73",
+      "image_bytes": 212820,
+      "mask_bytes": 20084
+    },
+    {
+      "id": "slice_021",
+      "image": "D:\\MTLUnet\\images\\slice_021.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_021.png",
+      "image_sha256": "36c7b67e0cff6265faa6e86bb3cbf9d0e643bba31cf4b353b78b01846975a7cd",
+      "mask_sha256": "add79636ffe09887776be2ec1d1adaca4cff2ad01163c9250c7ce457697b1c14",
+      "image_bytes": 198083,
+      "mask_bytes": 20329
+    },
+    {
+      "id": "slice_022",
+      "image": "D:\\MTLUnet\\images\\slice_022.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_022.png",
+      "image_sha256": "2a8d9b84c20d1d8f30e2c4c8a0183cbffb7d484549380475e3ac84eb5780e718",
+      "mask_sha256": "621e8883d814ab099bce94d01d9f3431439c5ba5a8fa2711775e2f978f5d2d04",
+      "image_bytes": 211687,
+      "mask_bytes": 20220
+    },
+    {
+      "id": "slice_023",
+      "image": "D:\\MTLUnet\\images\\slice_023.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_023.png",
+      "image_sha256": "2ef41a2a63a4ec76cd7dd995bbf2bed81796f37ebefe7ebe6539904c4f44c31a",
+      "mask_sha256": "dff18fae4117053895874f0d9e271bc89b9202dc7068a2f5a82e6113b1434355",
+      "image_bytes": 194669,
+      "mask_bytes": 20494
+    },
+    {
+      "id": "slice_024",
+      "image": "D:\\MTLUnet\\images\\slice_024.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_024.png",
+      "image_sha256": "17013515ac115550fc1a857b13c1b1b273b35c99d1b53ba9465e9944a54327ac",
+      "mask_sha256": "b2d652b595c13cfa20a17bfeeab267fa9555711ffb9b7162734fa02f5d757240",
+      "image_bytes": 201804,
+      "mask_bytes": 20534
+    },
+    {
+      "id": "slice_025",
+      "image": "D:\\MTLUnet\\images\\slice_025.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_025.png",
+      "image_sha256": "964af11d4c73735fba6c34b1a2dc7a7f001b0b520accb34377f499421c7604fe",
+      "mask_sha256": "a8696f7f498ead6d5d5f9fb1cf6e0bce238fa3ac8272fd620759579b3777f933",
+      "image_bytes": 203914,
+      "mask_bytes": 20653
+    },
+    {
+      "id": "slice_026",
+      "image": "D:\\MTLUnet\\images\\slice_026.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_026.png",
+      "image_sha256": "12d05e52ed7c92a63a297180ebbd47f855249a3a9ce6088a9fcd4e665fc50309",
+      "mask_sha256": "5964622805564cdcc33f48d06af23dfffc47c5264b6439cf21e6cdbfe4ada3d3",
+      "image_bytes": 209348,
+      "mask_bytes": 20353
+    },
+    {
+      "id": "slice_027",
+      "image": "D:\\MTLUnet\\images\\slice_027.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_027.png",
+      "image_sha256": "e992703718328528e3c68736a3a33d38d26a827a7d166618165b9a3bf3ed19e4",
+      "mask_sha256": "8c3a0d06ee92820e5c3e5ac621e8f7008ab10a6a6c0889a9d8ed9b6bbe487b07",
+      "image_bytes": 194127,
+      "mask_bytes": 20819
+    },
+    {
+      "id": "slice_028",
+      "image": "D:\\MTLUnet\\images\\slice_028.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_028.png",
+      "image_sha256": "eb5a0ef3da3c827d314de560ef35cc32ca388c03e93c4949dde67972cb648c70",
+      "mask_sha256": "7feed9bf1f339ba3d2511700ec6b89b8336a97f2b088625d9861be106f5a5004",
+      "image_bytes": 189469,
+      "mask_bytes": 20732
+    },
+    {
+      "id": "slice_029",
+      "image": "D:\\MTLUnet\\images\\slice_029.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_029.png",
+      "image_sha256": "c103d17fe97e3e997eacd0a24ac9adb2c3534ccaceb6c2c3db3bafffbba538f5",
+      "mask_sha256": "52daee5b0a6c6d360cdc012696d9a71f73af2966e547d3b854e1713fdc0c7b6c",
+      "image_bytes": 199458,
+      "mask_bytes": 20697
+    },
+    {
+      "id": "slice_030",
+      "image": "D:\\MTLUnet\\images\\slice_030.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_030.png",
+      "image_sha256": "573d821f7dfd154d8cfb6b5ff855de95164ac7f9371cb4f8aff50d19de6ef96c",
+      "mask_sha256": "2dffca5ffdffeae3772ebc82cf5c7f1b12a91be727c9e69cc335d3bf317505ab",
+      "image_bytes": 210254,
+      "mask_bytes": 20537
+    },
+    {
+      "id": "slice_031",
+      "image": "D:\\MTLUnet\\images\\slice_031.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_031.png",
+      "image_sha256": "18f7c3d72673bb7de9ad5a3e2f66dd2a396714e8905fcf46a4921c853fa2620f",
+      "mask_sha256": "16c5969d0ad0b13aa1725dbd2d7a990b68d64070acc88ced7aac1095a798667e",
+      "image_bytes": 206902,
+      "mask_bytes": 20566
+    },
+    {
+      "id": "slice_032",
+      "image": "D:\\MTLUnet\\images\\slice_032.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_032.png",
+      "image_sha256": "4926a07f9cd5ea857f70e6751c3b6cefc1c8e67599324611b9280f613cc24f1b",
+      "mask_sha256": "4fa89efc673ec2740f111093041b8f33fc254725a07ec3b2fc0254498bc203ca",
+      "image_bytes": 207850,
+      "mask_bytes": 20097
+    },
+    {
+      "id": "slice_033",
+      "image": "D:\\MTLUnet\\images\\slice_033.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_033.png",
+      "image_sha256": "15ade36b1ec048ef9bd8b6be5c05c8e352922580369cabf3250409065ade2315",
+      "mask_sha256": "f82202fb99f66fa33a2c7e240fb77fd38984941376500d8b740b6888e78842d7",
+      "image_bytes": 200405,
+      "mask_bytes": 19816
+    },
+    {
+      "id": "slice_034",
+      "image": "D:\\MTLUnet\\images\\slice_034.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_034.png",
+      "image_sha256": "0e026b0206a7392b9ad5b308cd8f54e6a4c4b92cb101c45d57b5b7d5665ff59d",
+      "mask_sha256": "46206be9d3a0b311437d2225a63a5c69be56eb9fa434df78b1229898cfafb0d5",
+      "image_bytes": 203222,
+      "mask_bytes": 19518
+    },
+    {
+      "id": "slice_035",
+      "image": "D:\\MTLUnet\\images\\slice_035.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_035.png",
+      "image_sha256": "d1b53118ecaaa7ceebcb7bafce354386928ff2de46fda36e52918afddf682a19",
+      "mask_sha256": "2348cbdd907c80cf51378b0cb617ea2c51621ad4ddd6471804df25899ab478b7",
+      "image_bytes": 207221,
+      "mask_bytes": 19488
+    },
+    {
+      "id": "slice_036",
+      "image": "D:\\MTLUnet\\images\\slice_036.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_036.png",
+      "image_sha256": "e9cf987dce954b6ae072ee1f3b79302b867efabfe1e3e3993c14d96b6040742e",
+      "mask_sha256": "3644dc880e602d3f527e5fe174310948805d0bdb62e1d8d2d7224e0bb9d2ca44",
+      "image_bytes": 207439,
+      "mask_bytes": 19977
+    },
+    {
+      "id": "slice_037",
+      "image": "D:\\MTLUnet\\images\\slice_037.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_037.png",
+      "image_sha256": "adf1da75c53b13aa9697cb29983603c0b082dfcf3b22fb20ab39cf06bdab38b5",
+      "mask_sha256": "17954741414e2510d66c66d3caeb79dae49ae5d8cdbf143fe0aa4524c1af4650",
+      "image_bytes": 206264,
+      "mask_bytes": 19625
+    },
+    {
+      "id": "slice_038",
+      "image": "D:\\MTLUnet\\images\\slice_038.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_038.png",
+      "image_sha256": "a8a1fe6c3e887825d7e6892a8fbffa5f6650883a56fc5f3df433509e27f35999",
+      "mask_sha256": "d0e5164530130ffeffc393defdd0100dae89985c94decb0fc481993c529751c6",
+      "image_bytes": 206001,
+      "mask_bytes": 19603
+    },
+    {
+      "id": "slice_039",
+      "image": "D:\\MTLUnet\\images\\slice_039.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_039.png",
+      "image_sha256": "b5a02e2ddc53b63b02d73bd5efdb1fd2c400f42149fcca02aa7b4df6167f6198",
+      "mask_sha256": "2cb8c0b93e418a99ca2a00863c6ce7d332806bd3aa866aeeb5f8a5acf25f4eb6",
+      "image_bytes": 207801,
+      "mask_bytes": 19893
+    },
+    {
+      "id": "slice_040",
+      "image": "D:\\MTLUnet\\images\\slice_040.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_040.png",
+      "image_sha256": "1bbba5401f055ffc394db7d65253d19b3702502097a3ba1cb7ffb70fa08d8e41",
+      "mask_sha256": "a947f92f9eccccfa5585145cc539cd0cf639575e28cc6b8bdfa436211f2b9ea0",
+      "image_bytes": 195486,
+      "mask_bytes": 20009
+    },
+    {
+      "id": "slice_041",
+      "image": "D:\\MTLUnet\\images\\slice_041.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_041.png",
+      "image_sha256": "b0f7d9037fd23467f067a74aa2c85aa47c05e3fd8c58258acf68367465aacfa7",
+      "mask_sha256": "692b1a99c0e64fcb203c80d3bfa63c321c18089c41313e35323d4a1ef8007498",
+      "image_bytes": 201050,
+      "mask_bytes": 19981
+    },
+    {
+      "id": "slice_042",
+      "image": "D:\\MTLUnet\\images\\slice_042.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_042.png",
+      "image_sha256": "b7e66ecc90e25acce361a6cf8587857f1b4d2a70242ee5a41310d86e77ee04d2",
+      "mask_sha256": "f1091cfab48c59ffce53db460ab7c6d37e5aa4c0cd022f90b5a4e1cab4dd8262",
+      "image_bytes": 203095,
+      "mask_bytes": 20073
+    },
+    {
+      "id": "slice_043",
+      "image": "D:\\MTLUnet\\images\\slice_043.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_043.png",
+      "image_sha256": "04e7a922c1af74b69bd6677ab11a6eaae7ba5d76b875168593e3f096c7af9918",
+      "mask_sha256": "594a18a4766b87f5eb221b973323f9cf319395e0ae26d6fb87f7978cc6af2353",
+      "image_bytes": 203189,
+      "mask_bytes": 20265
+    },
+    {
+      "id": "slice_044",
+      "image": "D:\\MTLUnet\\images\\slice_044.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_044.png",
+      "image_sha256": "730066e85dea90bca8128e6d545f4d3a309278319300502a5a6007cf5f551580",
+      "mask_sha256": "4c241df4bb0fc43a90779795083c255b0d5ea49d41cb44120467f20bf89ef752",
+      "image_bytes": 207191,
+      "mask_bytes": 20356
+    },
+    {
+      "id": "slice_045",
+      "image": "D:\\MTLUnet\\images\\slice_045.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_045.png",
+      "image_sha256": "027fd807241e3c3f43450e8598fbdfb99212ad3b0b492fe6593c46237cb8a70f",
+      "mask_sha256": "ff87a668d00d2416296f6c99a7a7bb51ceda7175e020bacdff79afb9e2aee3a3",
+      "image_bytes": 197992,
+      "mask_bytes": 20441
+    },
+    {
+      "id": "slice_046",
+      "image": "D:\\MTLUnet\\images\\slice_046.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_046.png",
+      "image_sha256": "ea477f57a7c458b7b022e4c5ee7362e66706d067ef65deb83502cd2e17725a09",
+      "mask_sha256": "f1f7862d596523e9c722e18a5793e2b3d78743b2718513b121f29d89fe6cc273",
+      "image_bytes": 196328,
+      "mask_bytes": 20540
+    },
+    {
+      "id": "slice_047",
+      "image": "D:\\MTLUnet\\images\\slice_047.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_047.png",
+      "image_sha256": "3819e901f7d18207b1b4e6a258f2b9daa79f356e57f4ee87a5ef1aa08a26c135",
+      "mask_sha256": "b62b5e8cfa051678cfa0ee88d6d90867865e9a287ba0513f61220380e705b14f",
+      "image_bytes": 193413,
+      "mask_bytes": 20287
+    },
+    {
+      "id": "slice_048",
+      "image": "D:\\MTLUnet\\images\\slice_048.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_048.png",
+      "image_sha256": "478907aab052b13414ba3c98b470da7dd079a8aa9f079cd50f053308045cd0ac",
+      "mask_sha256": "6592f4df123603c1fc9ac3d5928b50fda2d397cf714c95efbf7a3cae1300ca50",
+      "image_bytes": 187119,
+      "mask_bytes": 20232
+    },
+    {
+      "id": "slice_049",
+      "image": "D:\\MTLUnet\\images\\slice_049.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_049.png",
+      "image_sha256": "fc321823d0e22d929d6e3e8c1988fa203bc636b8c1ff74d882e939116bfddf8b",
+      "mask_sha256": "f6df3b6f749621dd24a6d905052b252bd5a4acf6b0298fffee511eb6ced29856",
+      "image_bytes": 190801,
+      "mask_bytes": 19939
+    },
+    {
+      "id": "slice_050",
+      "image": "D:\\MTLUnet\\images\\slice_050.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_050.png",
+      "image_sha256": "085082279b6cacc80b6da6c2cedfa6e2b619672dc90ebe21c2a1fe872958f81d",
+      "mask_sha256": "c0ffc2d6afb3ea572c50eb45927893bfdd2e313a248891894a6f1e19d2365fb4",
+      "image_bytes": 195194,
+      "mask_bytes": 20103
+    },
+    {
+      "id": "slice_051",
+      "image": "D:\\MTLUnet\\images\\slice_051.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_051.png",
+      "image_sha256": "36d11df975d6d5a169f5af6f90e9d1778f7111741cb963413c8450977179f8b9",
+      "mask_sha256": "d85963b495d144d575ed39b00eb2ac3529d3f552e5820fc24a2ff47fdc84dba8",
+      "image_bytes": 175400,
+      "mask_bytes": 19811
+    },
+    {
+      "id": "slice_052",
+      "image": "D:\\MTLUnet\\images\\slice_052.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_052.png",
+      "image_sha256": "35cca633f37d259fbdf625c2879a8bb811e2570d7f3b8e1674329ca4220a4121",
+      "mask_sha256": "21139ee053f9383930dd7441aa45cd7a4109837c0af1d2529930587656539913",
+      "image_bytes": 195895,
+      "mask_bytes": 19934
+    },
+    {
+      "id": "slice_053",
+      "image": "D:\\MTLUnet\\images\\slice_053.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_053.png",
+      "image_sha256": "162220a6d435f84e2516424ed0ea4952c4e99bf8343c09d8375aea56ed6f6e09",
+      "mask_sha256": "eadf96a173605dc5782514a8159ae8c4f2f8cf4e68e0cf403ddaff4dd0123834",
+      "image_bytes": 198712,
+      "mask_bytes": 19962
+    },
+    {
+      "id": "slice_054",
+      "image": "D:\\MTLUnet\\images\\slice_054.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_054.png",
+      "image_sha256": "2ee792c69a3cde88299cbac305009ed9752fb1cb6cd4dca74b2d5a33e5df2760",
+      "mask_sha256": "f27a33fc21c2c75adedddfc2bbe94f4f89ff7844f49648d282692eada9631c25",
+      "image_bytes": 200308,
+      "mask_bytes": 19870
+    },
+    {
+      "id": "slice_055",
+      "image": "D:\\MTLUnet\\images\\slice_055.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_055.png",
+      "image_sha256": "c9f17693012e9e9a5a5dd96980e93217e51a2719c497940426871638ca59c01b",
+      "mask_sha256": "d88e2ddabcc1054183ba814ef7c4a00edbe5d9d22d8a489c72d4a3abe40f55e2",
+      "image_bytes": 198700,
+      "mask_bytes": 19928
+    },
+    {
+      "id": "slice_056",
+      "image": "D:\\MTLUnet\\images\\slice_056.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_056.png",
+      "image_sha256": "edcddba3a56bb24d10cff385281163d082922c217d182d4f3585a9a6f8d5a37d",
+      "mask_sha256": "2e5e5c7e133ca475174119266a86d9b27c9ecfad83e47b0555ff54fd226bbe5f",
+      "image_bytes": 196582,
+      "mask_bytes": 20066
+    },
+    {
+      "id": "slice_057",
+      "image": "D:\\MTLUnet\\images\\slice_057.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_057.png",
+      "image_sha256": "6812a3d15ca13ab0c32b1ebbd985d443c3055c108f600393518e4414c2abf420",
+      "mask_sha256": "0401dc498897fb0daa0420c12286aa76898f0a0a0439b59a829e1772903e4c92",
+      "image_bytes": 190076,
+      "mask_bytes": 20389
+    },
+    {
+      "id": "slice_058",
+      "image": "D:\\MTLUnet\\images\\slice_058.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_058.png",
+      "image_sha256": "8dc889e1c7392fb149d9fe9cc0d3b800a46826d998f5953c1fbcc5d3f1e38866",
+      "mask_sha256": "080b0530c02ec1d6fb74627e31d4689619d1e79596a0fcfad3fbb352c47c42e3",
+      "image_bytes": 187434,
+      "mask_bytes": 20359
+    },
+    {
+      "id": "slice_059",
+      "image": "D:\\MTLUnet\\images\\slice_059.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_059.png",
+      "image_sha256": "2929fd003b6a0371c8352b722c2b289b630b24153c9fb0249e327fdc54387713",
+      "mask_sha256": "553d50721a3cc0b5fe08d765e3d1832806ae2387b3022a6b2572a6462b20b217",
+      "image_bytes": 202394,
+      "mask_bytes": 20602
+    },
+    {
+      "id": "slice_060",
+      "image": "D:\\MTLUnet\\images\\slice_060.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_060.png",
+      "image_sha256": "35805d5d50d784c9c5b4ed7f4e8bcb44ce601623df83623b3881be4f5ed85753",
+      "mask_sha256": "9d80779b625d94dff46271f48cac0c45c5d65ed7f57fe36f45d5403b782eca33",
+      "image_bytes": 198013,
+      "mask_bytes": 20326
+    },
+    {
+      "id": "slice_061",
+      "image": "D:\\MTLUnet\\images\\slice_061.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_061.png",
+      "image_sha256": "1eba7158d10f4ad98efbdef507316a1b0fe91db4b12446fbee3aed30eaea42cf",
+      "mask_sha256": "a49754b4d0100e68fb2404e31f74d61ea91ca097b6f4e470df3b8c1dcb3059ef",
+      "image_bytes": 201533,
+      "mask_bytes": 20608
+    },
+    {
+      "id": "slice_062",
+      "image": "D:\\MTLUnet\\images\\slice_062.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_062.png",
+      "image_sha256": "c68ddb1c9b357f9bbe010bb1d8eacf3146fb128eaf6a657725ceb19c1260bf2b",
+      "mask_sha256": "465b5f6cd4d6d95472dfa0d76770f72e02974acc426338fc5608142f04b8083c",
+      "image_bytes": 199052,
+      "mask_bytes": 20562
+    },
+    {
+      "id": "slice_063",
+      "image": "D:\\MTLUnet\\images\\slice_063.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_063.png",
+      "image_sha256": "0e3fd1c7f41b24ccb53cd5da4758aed903285077208f8915aced56cc02ec5624",
+      "mask_sha256": "ed1b349aca2e5f601b93b2434d6cf1bfcb7ec5a0b4f4f7d7f13a33d1e24e42ef",
+      "image_bytes": 197984,
+      "mask_bytes": 20396
+    },
+    {
+      "id": "slice_064",
+      "image": "D:\\MTLUnet\\images\\slice_064.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_064.png",
+      "image_sha256": "9267bd313a1fb232fc0d1df91945251beb6397cc43ca513a948581dbb8983b33",
+      "mask_sha256": "64e5f3cd52ba7b0f273a1cbe997ccba2daa1427856244edbc0c375e43af5eb8f",
+      "image_bytes": 193846,
+      "mask_bytes": 20116
+    },
+    {
+      "id": "slice_065",
+      "image": "D:\\MTLUnet\\images\\slice_065.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_065.png",
+      "image_sha256": "8d7c3b553e8cff001668d43574755d5d072cdab39238b288bcc89c16df393902",
+      "mask_sha256": "ffbd88dadffc5d8436627a1aa751d0c386e6dba8299fd4c9f65cd8e89ccbd8a7",
+      "image_bytes": 208160,
+      "mask_bytes": 19774
+    },
+    {
+      "id": "slice_066",
+      "image": "D:\\MTLUnet\\images\\slice_066.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_066.png",
+      "image_sha256": "6994fadfa33a9788d02cf48b1fe08d360c44c60629eeba653426312f54a1a9a6",
+      "mask_sha256": "25f183458fe248a488db12ef7862a2c02d02a3c9fcaa827fce16fd44c443767a",
+      "image_bytes": 214225,
+      "mask_bytes": 20095
+    },
+    {
+      "id": "slice_067",
+      "image": "D:\\MTLUnet\\images\\slice_067.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_067.png",
+      "image_sha256": "49a039eff21cc3d95f01b8d3abb0843cd0407eddb6aa4f4b3ce5a113e13aaad7",
+      "mask_sha256": "f56c6acb02eccf2d5140aa0109b77ffc224a27a1d345baead8f977a6d4c039c3",
+      "image_bytes": 206650,
+      "mask_bytes": 19884
+    },
+    {
+      "id": "slice_068",
+      "image": "D:\\MTLUnet\\images\\slice_068.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_068.png",
+      "image_sha256": "f2524c59be4bde1d8501b550bffd184ea079dfa471d27fbc1ddb7b0692f324ad",
+      "mask_sha256": "1ca393b409dba7a36a0f775127e308799122d4e044389215eae136ec5839c23c",
+      "image_bytes": 199262,
+      "mask_bytes": 20192
+    },
+    {
+      "id": "slice_069",
+      "image": "D:\\MTLUnet\\images\\slice_069.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_069.png",
+      "image_sha256": "a201cacf6ed2a8ccd56dd0a400494ecae133f0289fc0da3d28b85f837b942504",
+      "mask_sha256": "c9c72a19509dfd756c59a8946eccd5f5dc6a611cacbb17c71138a7748ae8bcee",
+      "image_bytes": 201125,
+      "mask_bytes": 20125
+    },
+    {
+      "id": "slice_070",
+      "image": "D:\\MTLUnet\\images\\slice_070.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_070.png",
+      "image_sha256": "599fbae92a61b9d68c0f14c3266b6e6e5c274e65035c200579021b0bd417443d",
+      "mask_sha256": "8f380cceb1d3b0ddf6e32c943986cc55c814be98b23407bba2a2f5b2a816f317",
+      "image_bytes": 201515,
+      "mask_bytes": 19738
+    },
+    {
+      "id": "slice_071",
+      "image": "D:\\MTLUnet\\images\\slice_071.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_071.png",
+      "image_sha256": "552a9ff69ea7edf7f5a201daf56691fc69f3c0b47ccc4be58be4c7dc2f799c74",
+      "mask_sha256": "2b85cbdf0172bbb8a989af693939dbe5dbc0d626ec02ca148fc6e72ce4eadfb0",
+      "image_bytes": 201356,
+      "mask_bytes": 19785
+    },
+    {
+      "id": "slice_072",
+      "image": "D:\\MTLUnet\\images\\slice_072.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_072.png",
+      "image_sha256": "fa3680b9fc3a67c9ecb39845d27fb4dc13cac78c3faf050a3e42575d7673834e",
+      "mask_sha256": "bbc6d09f58694c585a0983c027df32ffecbc34ef998b6ff5458027e9521f9265",
+      "image_bytes": 189094,
+      "mask_bytes": 19596
+    },
+    {
+      "id": "slice_073",
+      "image": "D:\\MTLUnet\\images\\slice_073.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_073.png",
+      "image_sha256": "1888a6f8e818ca6b421acfd13dfaa87785ac7d42918d998376947457d5325a2d",
+      "mask_sha256": "3d672c30ec02c32081e0c6a154f51bae10cdc1d7e37cf6b5ae06c31a4c613fbe",
+      "image_bytes": 189487,
+      "mask_bytes": 19845
+    },
+    {
+      "id": "slice_074",
+      "image": "D:\\MTLUnet\\images\\slice_074.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_074.png",
+      "image_sha256": "b50a16f1ec87602cdc3d83c12286c62f50abb22b6f95c18a3669fab7784768de",
+      "mask_sha256": "1da7d9330ad201a163eb95e84b20206ad51ad9e7b7a16d29a13cd30caf94397f",
+      "image_bytes": 199014,
+      "mask_bytes": 19858
+    },
+    {
+      "id": "slice_075",
+      "image": "D:\\MTLUnet\\images\\slice_075.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_075.png",
+      "image_sha256": "8c17fac61904dada72c5774b717d62097599ec271cceb09c95e744e68aa2501c",
+      "mask_sha256": "8768475bc89ac76a25873ef4abac9390750bd1cdcf269b6be35cd49a8e22db00",
+      "image_bytes": 199769,
+      "mask_bytes": 19878
+    },
+    {
+      "id": "slice_076",
+      "image": "D:\\MTLUnet\\images\\slice_076.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_076.png",
+      "image_sha256": "db8d2341a674c991f11a71ddfe07c794888cca52ca4d3ec06b70f018d2bc33d0",
+      "mask_sha256": "83bc3ce588f14de58153b919524658676fca46556bb708335d41869e334bae68",
+      "image_bytes": 198046,
+      "mask_bytes": 19790
+    },
+    {
+      "id": "slice_077",
+      "image": "D:\\MTLUnet\\images\\slice_077.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_077.png",
+      "image_sha256": "7e362ecc185afdc33314768d29e01380664ddacfb38c282ff165afea9a9cd2e7",
+      "mask_sha256": "6a24cfda2235393366e580ca03bf6e18d2d3dbe163d5be2317fe583ae2bd49d8",
+      "image_bytes": 199117,
+      "mask_bytes": 19759
+    },
+    {
+      "id": "slice_078",
+      "image": "D:\\MTLUnet\\images\\slice_078.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_078.png",
+      "image_sha256": "2b793bf48a62a671a4a0bb0bfb6c1006d18770a9033888bf2700291c5e61d5e1",
+      "mask_sha256": "281d0f613dc8db112551c21bbaefe1ae43f8e3a0903edd9a16a61211ed3c089c",
+      "image_bytes": 198894,
+      "mask_bytes": 19813
+    },
+    {
+      "id": "slice_079",
+      "image": "D:\\MTLUnet\\images\\slice_079.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_079.png",
+      "image_sha256": "c8fbedf29aba39fee9aa0ac0f90a347e80c2ba98712cc732946fa0afdcca93b1",
+      "mask_sha256": "7b36a962d2eeb615ffa9d5c2f471a227cc5c2838d25a95f8ade4e136770805d0",
+      "image_bytes": 202251,
+      "mask_bytes": 19794
+    },
+    {
+      "id": "slice_080",
+      "image": "D:\\MTLUnet\\images\\slice_080.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_080.png",
+      "image_sha256": "25bd89c0fb15723449cc638937abd4aa7646122bf4cb640c782c16533927cb2d",
+      "mask_sha256": "2c28f4a512bd1eb31a03a0699fd2dea9d2830038dbc3e6cfcf0a9433bace5dd3",
+      "image_bytes": 195072,
+      "mask_bytes": 19784
+    },
+    {
+      "id": "slice_081",
+      "image": "D:\\MTLUnet\\images\\slice_081.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_081.png",
+      "image_sha256": "05eb376c83413dce89945bdccc70ffb8f1e56979eff0bf4f86aee820a4439ab2",
+      "mask_sha256": "78bf8105654a9921df04379bd864c6db12c387ee937ea1b91dad48542b4fc297",
+      "image_bytes": 200306,
+      "mask_bytes": 20141
+    },
+    {
+      "id": "slice_082",
+      "image": "D:\\MTLUnet\\images\\slice_082.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_082.png",
+      "image_sha256": "77255b30c1236c4d234b0ac1daafebf1b284b77ddf092fabcc6bfb089741e90f",
+      "mask_sha256": "8415063367a06cc0733c8007c77f52146e0a1fb315d15ccf56872be2617613b2",
+      "image_bytes": 198610,
+      "mask_bytes": 20156
+    },
+    {
+      "id": "slice_083",
+      "image": "D:\\MTLUnet\\images\\slice_083.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_083.png",
+      "image_sha256": "757ad6c365ea3308f988b70c67b915e637926b2e566ce3acacd517b6fc70fbe9",
+      "mask_sha256": "3a7adc99424c9e1a572e6b061d219b3002e19c0c9e4d156cbf54ff5758709a96",
+      "image_bytes": 196410,
+      "mask_bytes": 20093
+    },
+    {
+      "id": "slice_084",
+      "image": "D:\\MTLUnet\\images\\slice_084.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_084.png",
+      "image_sha256": "017c82e033e072e89d02e6fa90999ba392aa35a04a9fc637bf22e76dc6a2616f",
+      "mask_sha256": "7c528f2c2a5406056bdc1745425c12d845dab85ea9e1f3af5b80d745e858ca79",
+      "image_bytes": 199581,
+      "mask_bytes": 20260
+    },
+    {
+      "id": "slice_085",
+      "image": "D:\\MTLUnet\\images\\slice_085.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_085.png",
+      "image_sha256": "3c5c14a357b934b75d7379f91af9f6cf4a84150d76cf052eebe8c89968edb7f6",
+      "mask_sha256": "c3dbe4e83429940b91ac6d1630ecd150f9286e457f7feefb06aae23ae049a75d",
+      "image_bytes": 199392,
+      "mask_bytes": 20324
+    },
+    {
+      "id": "slice_086",
+      "image": "D:\\MTLUnet\\images\\slice_086.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_086.png",
+      "image_sha256": "09c8d1dec33423c6122c22c092925cc30449b33ad5e45b5251056666df3df047",
+      "mask_sha256": "066f1cd4fb1d896f644563251e29dd20d42a82e63de8865917b7e75221b2a747",
+      "image_bytes": 198682,
+      "mask_bytes": 20509
+    },
+    {
+      "id": "slice_087",
+      "image": "D:\\MTLUnet\\images\\slice_087.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_087.png",
+      "image_sha256": "b5a99272b6ad19b1ac51cc908eed2216543183941ee8a02c69798a4033b1cd28",
+      "mask_sha256": "5cb51917c4a56e37c07394783f1a1ea8f3af77e08f2bf2f2174a7f07808cef66",
+      "image_bytes": 199428,
+      "mask_bytes": 20537
+    },
+    {
+      "id": "slice_088",
+      "image": "D:\\MTLUnet\\images\\slice_088.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_088.png",
+      "image_sha256": "67399c6cc2ead98ee87dc9b88719a17f1cebffc50d9fa8f69295f775e65ccb57",
+      "mask_sha256": "f06f9f561cc7dd5eb0af603bf62d6a5cded8dbb8e72f561f6a038a386a4c6846",
+      "image_bytes": 198442,
+      "mask_bytes": 20900
+    },
+    {
+      "id": "slice_089",
+      "image": "D:\\MTLUnet\\images\\slice_089.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_089.png",
+      "image_sha256": "0952e63e7aa14f56ace39a37ec00c81b31a89d4314f34e7a3fd3e3c86a80b66f",
+      "mask_sha256": "a5e3376e71b9e7008bb4c6b239831715a99aace439a8a2efecc9851045da670b",
+      "image_bytes": 200917,
+      "mask_bytes": 21006
+    },
+    {
+      "id": "slice_090",
+      "image": "D:\\MTLUnet\\images\\slice_090.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_090.png",
+      "image_sha256": "e12adc02907e902191c2a9001d2b1e1bfb0d31f1c16be95a6c03fdc3316eb3d6",
+      "mask_sha256": "0a303ce4506b51151b46b668934a8249827486c94a59b07e90dde7321daa833d",
+      "image_bytes": 198836,
+      "mask_bytes": 20889
+    },
+    {
+      "id": "slice_091",
+      "image": "D:\\MTLUnet\\images\\slice_091.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_091.png",
+      "image_sha256": "397b2c346815a655f7ce1ba3a5197e37e219772689b7de4a65bcced4d2ecf624",
+      "mask_sha256": "4b480684cb515847da78bb34e86384144cca9e0f9dc173ed80fec63335a6864c",
+      "image_bytes": 199811,
+      "mask_bytes": 20814
+    },
+    {
+      "id": "slice_092",
+      "image": "D:\\MTLUnet\\images\\slice_092.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_092.png",
+      "image_sha256": "32713312ef5363a3cb42ad2c61a11cfdec9720cb25ab85df8c6280869cb01d7b",
+      "mask_sha256": "860270dc0c01912b9c2fcc6056eafd70cb2fb2e468b6be5a97b153bcce25bc73",
+      "image_bytes": 200069,
+      "mask_bytes": 20818
+    },
+    {
+      "id": "slice_093",
+      "image": "D:\\MTLUnet\\images\\slice_093.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_093.png",
+      "image_sha256": "3304567f7eb8026f365893964fd79d43f13ab0e49b1bf2521d246d1dae6e0bb1",
+      "mask_sha256": "83942468346961a4d3ac5fa27947472d3e27a71b173471b9ad6d11ea65a2c7a6",
+      "image_bytes": 200849,
+      "mask_bytes": 20703
+    },
+    {
+      "id": "slice_094",
+      "image": "D:\\MTLUnet\\images\\slice_094.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_094.png",
+      "image_sha256": "7ef28a42d36f0183b55a9d5f8571be90c8762bca114be3fa114ed388a45028db",
+      "mask_sha256": "48c6a0941d3f9d7a830bd018ad1066948939b45b7075a453967531a9f6b3e001",
+      "image_bytes": 198610,
+      "mask_bytes": 20507
+    },
+    {
+      "id": "slice_095",
+      "image": "D:\\MTLUnet\\images\\slice_095.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_095.png",
+      "image_sha256": "82285213c417c6573ad5aee318b7c21edc505bdf22f0da227029cdc3a2831ed4",
+      "mask_sha256": "917ca22c25ee5694bda3890aaf659a72f49aa8160630eff5ab87e7d8182e9a56",
+      "image_bytes": 194389,
+      "mask_bytes": 20456
+    },
+    {
+      "id": "slice_096",
+      "image": "D:\\MTLUnet\\images\\slice_096.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_096.png",
+      "image_sha256": "22c29fa7e8bd2a5062d42d3e15ef325fdd34ac669f83a26b50e92abf66e49dbb",
+      "mask_sha256": "e271e37a9b2d92eb85bf549f18f1516a706f49207de438f4731dc97f5597c201",
+      "image_bytes": 199107,
+      "mask_bytes": 20331
+    },
+    {
+      "id": "slice_097",
+      "image": "D:\\MTLUnet\\images\\slice_097.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_097.png",
+      "image_sha256": "ab7fbc5f7254c7abcbffc5b29725f85b08864fd6cec25459fd72a35d026bb7b8",
+      "mask_sha256": "aada2053209a995f9a20fd57361f057fe4aa113dfcfbe616d338ca578ebc45e1",
+      "image_bytes": 193710,
+      "mask_bytes": 20120
+    },
+    {
+      "id": "slice_098",
+      "image": "D:\\MTLUnet\\images\\slice_098.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_098.png",
+      "image_sha256": "a24535786f1cc7f7cecf624822ea661ccbe9eb9b29095145ce094b290c3f4764",
+      "mask_sha256": "0f86a28a19002ec4a82f675131275e095859c70682332cc81c9fdcb10313256b",
+      "image_bytes": 190399,
+      "mask_bytes": 20287
+    },
+    {
+      "id": "slice_099",
+      "image": "D:\\MTLUnet\\images\\slice_099.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_099.png",
+      "image_sha256": "2ab3f1ef4bb6ffc8850fc45bda2205bd66ca117e9da3a0a96023ba0e45f3195f",
+      "mask_sha256": "bc0fe2ee5e34ca25160ee552d640f8b49a41c5270dbe8370b23d408b88ee927f",
+      "image_bytes": 192394,
+      "mask_bytes": 20278
+    },
+    {
+      "id": "slice_100",
+      "image": "D:\\MTLUnet\\images\\slice_100.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_100.png",
+      "image_sha256": "77d0f8665f76205d534f70d89ed939f43829da5396796ccba900fc684cfd1986",
+      "mask_sha256": "d99cc1c05a56e9314b50d1f3c9471249faa81fb9c7ced2928e7baa9038e616d2",
+      "image_bytes": 195437,
+      "mask_bytes": 20241
+    },
+    {
+      "id": "slice_101",
+      "image": "D:\\MTLUnet\\images\\slice_101.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_101.png",
+      "image_sha256": "48bdd5948dfa366f0c5ad935cf6719e8287b95b996d78b5d133d225fb527fe75",
+      "mask_sha256": "17558336e8f7e428dc8d31855ece15073a87db3b64ffb4f89367e80793e55be8",
+      "image_bytes": 197944,
+      "mask_bytes": 20146
+    },
+    {
+      "id": "slice_102",
+      "image": "D:\\MTLUnet\\images\\slice_102.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_102.png",
+      "image_sha256": "6ea4cfd490ae894d2cc8098225ce6fed9e4a1bb904453c98caaa342c4eeac19b",
+      "mask_sha256": "e69d018e8f5cc2bcf606461fffa64270566963b540c7868c1df7b678200c34d4",
+      "image_bytes": 202741,
+      "mask_bytes": 20345
+    },
+    {
+      "id": "slice_103",
+      "image": "D:\\MTLUnet\\images\\slice_103.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_103.png",
+      "image_sha256": "67b798aa7047688a824270e89ad150481ceb2f8dd086dd9dc5ecfbc909e264f0",
+      "mask_sha256": "33c58fdce678ca8b5fbe339589a103659e97e743e6dcc8814fef11065790bb3f",
+      "image_bytes": 193682,
+      "mask_bytes": 20243
+    },
+    {
+      "id": "slice_104",
+      "image": "D:\\MTLUnet\\images\\slice_104.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_104.png",
+      "image_sha256": "521981074485431c8b1e1f4c3be9c45a4012709c037d0ff5e7b9dab122f379e7",
+      "mask_sha256": "b38ed9ed777d1dd91ed599c0fbd042ae136001de85a9b3cead384b2e1c74086f",
+      "image_bytes": 195806,
+      "mask_bytes": 20622
+    },
+    {
+      "id": "slice_105",
+      "image": "D:\\MTLUnet\\images\\slice_105.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_105.png",
+      "image_sha256": "ab2ee8288b0002ab762199d8d464647491a5f58305101db34ac11857ae1a1645",
+      "mask_sha256": "1cf6122e13751167c27a56166281f54bcc6562f7aaed94b030983e57c902a47c",
+      "image_bytes": 193401,
+      "mask_bytes": 20405
+    },
+    {
+      "id": "slice_106",
+      "image": "D:\\MTLUnet\\images\\slice_106.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_106.png",
+      "image_sha256": "4a0603cb21733ec2bcdbd1d88b4b479af0f0775ca1564476ccf599bbab93bd54",
+      "mask_sha256": "f463575e5a7b0e5d5fa6f8b588098ffd411eeb3e066b0cfc75d16ab912a91d20",
+      "image_bytes": 192385,
+      "mask_bytes": 20051
+    },
+    {
+      "id": "slice_107",
+      "image": "D:\\MTLUnet\\images\\slice_107.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_107.png",
+      "image_sha256": "ef384c6e178fa0b9bd3537401c7b77fd31f6b793096a4e6193f0c3e7105dd091",
+      "mask_sha256": "cce93c47b5302dfa4203b5f1324841bb20ff08db04c6e50c7ebe032021732d09",
+      "image_bytes": 189058,
+      "mask_bytes": 20216
+    },
+    {
+      "id": "slice_108",
+      "image": "D:\\MTLUnet\\images\\slice_108.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_108.png",
+      "image_sha256": "b6e88cd3d12d1e396d393c65745d3d4831dc8b2501871f29f1688bf0beaec43b",
+      "mask_sha256": "b65fe878134ece0b615ad49e3834a1959261d9be8726cbbb2d8fa5fd0a3b8d54",
+      "image_bytes": 193239,
+      "mask_bytes": 20377
+    },
+    {
+      "id": "slice_109",
+      "image": "D:\\MTLUnet\\images\\slice_109.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_109.png",
+      "image_sha256": "cd2dab21ad69ba4a506a46848866d8e7903cd706c11d9f38fd49ab7f3194e444",
+      "mask_sha256": "2a0930fcbfc36283b56a1d13419e4bf89d793c46572bfb8741c0f70953134f69",
+      "image_bytes": 188537,
+      "mask_bytes": 20035
+    },
+    {
+      "id": "slice_110",
+      "image": "D:\\MTLUnet\\images\\slice_110.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_110.png",
+      "image_sha256": "6e62409ee1508eaa4bb5d99eef979b9bb4f3012eceae42b64e516d1e5983284f",
+      "mask_sha256": "c99459df36907bfab873d4e3f00ba5b709e63842d3e545a8b024eb2e78bc8a27",
+      "image_bytes": 193474,
+      "mask_bytes": 19977
+    },
+    {
+      "id": "slice_111",
+      "image": "D:\\MTLUnet\\images\\slice_111.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_111.png",
+      "image_sha256": "eaafb4c30215c5d3bda54277bf1eb2460cb344e3f1a59185a96d2a2ec361f0e6",
+      "mask_sha256": "d9bc85e3cd569bfd4f25d4389572a465744ed48488d9671ea2597ee698da0a21",
+      "image_bytes": 185696,
+      "mask_bytes": 20003
+    },
+    {
+      "id": "slice_112",
+      "image": "D:\\MTLUnet\\images\\slice_112.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_112.png",
+      "image_sha256": "b6ac7ad99b077004ad4698fc9ff7e3b8704704919bdb7177b597a7aac59684a4",
+      "mask_sha256": "5be31201d712f47fc5fa367840a84ad5e46459ef10ac847d7c98cc59f6e6a85e",
+      "image_bytes": 196049,
+      "mask_bytes": 20037
+    },
+    {
+      "id": "slice_113",
+      "image": "D:\\MTLUnet\\images\\slice_113.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_113.png",
+      "image_sha256": "b1621fcc2c3afc591ddb692e9f921aeb4bc9c072df6032185b44422cefbf2fdf",
+      "mask_sha256": "d040e07c72635f50ce7ee1d5e59fc172af2819f3805eb2a8e2e5b0c556e3b748",
+      "image_bytes": 189668,
+      "mask_bytes": 20260
+    },
+    {
+      "id": "slice_114",
+      "image": "D:\\MTLUnet\\images\\slice_114.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_114.png",
+      "image_sha256": "355653f3770f9943f9372cbed671ec175b5f14a1191693e886ca8c8d9a415558",
+      "mask_sha256": "d903c008e6953f55c0f09dd9ec8abd82533472fb77f1899814db23791e1aff9a",
+      "image_bytes": 187175,
+      "mask_bytes": 20453
+    },
+    {
+      "id": "slice_115",
+      "image": "D:\\MTLUnet\\images\\slice_115.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_115.png",
+      "image_sha256": "e4d0684a1d410ab3fa07c12732a73be706a4b19785dfd8dfa321f0a25f504d0c",
+      "mask_sha256": "16754b2212e5c2b963baf1464dad3eb30955b0fe73d762fda1e714b93c16038a",
+      "image_bytes": 190016,
+      "mask_bytes": 20542
+    },
+    {
+      "id": "slice_116",
+      "image": "D:\\MTLUnet\\images\\slice_116.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_116.png",
+      "image_sha256": "f5a91095729ff4b8b770d5fc1aaa1cbb8faf0b0da739d89e7a3a0071487b6c5a",
+      "mask_sha256": "95836ee2bcd278634da63a865b0c02f21dd836c042d682f402e4fb8a109d5c68",
+      "image_bytes": 193196,
+      "mask_bytes": 20882
+    },
+    {
+      "id": "slice_117",
+      "image": "D:\\MTLUnet\\images\\slice_117.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_117.png",
+      "image_sha256": "02c5a2657cb4b751aa1e1761d60e514539589dd6ef2ce9f8c95c6f27a24c76ca",
+      "mask_sha256": "9d7a5747411d434f3c2623d1127398303960718231c96426f12d67477f7a0eb8",
+      "image_bytes": 200733,
+      "mask_bytes": 20883
+    },
+    {
+      "id": "slice_118",
+      "image": "D:\\MTLUnet\\images\\slice_118.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_118.png",
+      "image_sha256": "e13790a4c25fe8ab89030ffcdcf1e1d3e803efbe9850605b2133f111353e3044",
+      "mask_sha256": "332127a12b5b78811876a44aec13811e03ed38511ee1fc2edbb2c9f4521f809c",
+      "image_bytes": 197045,
+      "mask_bytes": 20898
+    },
+    {
+      "id": "slice_119",
+      "image": "D:\\MTLUnet\\images\\slice_119.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_119.png",
+      "image_sha256": "b8f58eeae1a5daba8b7eab417540ea5447012d216e5794d57f992888c7d0c2c8",
+      "mask_sha256": "99430cc6fa613f44135db199b3b27651965c2a373091db9f93b5456a0e28a39a",
+      "image_bytes": 196428,
+      "mask_bytes": 20818
+    },
+    {
+      "id": "slice_120",
+      "image": "D:\\MTLUnet\\images\\slice_120.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_120.png",
+      "image_sha256": "981de25653f62baec2dc964b4caa4de73393d9f8513697da0e8520a6b7cb9a81",
+      "mask_sha256": "e64f7ab914b081648b477d228931990619d9e7705ff566cfb64ca329393568c6",
+      "image_bytes": 200350,
+      "mask_bytes": 20788
+    },
+    {
+      "id": "slice_121",
+      "image": "D:\\MTLUnet\\images\\slice_121.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_121.png",
+      "image_sha256": "80aa4d02a909f3f8f306235f059299ea463ce6f99d6b788efd7bf49ad34dc010",
+      "mask_sha256": "13dd7d0a8bb39f924ad7908bd07c198fff1022e6a7b2660957f6c932393bb12f",
+      "image_bytes": 193213,
+      "mask_bytes": 20493
+    },
+    {
+      "id": "slice_122",
+      "image": "D:\\MTLUnet\\images\\slice_122.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_122.png",
+      "image_sha256": "2ef3a3269240990f90a2f4347ec7948f2585c0278efbb6264ade7e65afaf64c4",
+      "mask_sha256": "748d7d3147d290f9433deadaf0350796dbaefcf01fc0c3db7ef60a9f41d0702b",
+      "image_bytes": 194761,
+      "mask_bytes": 20769
+    },
+    {
+      "id": "slice_123",
+      "image": "D:\\MTLUnet\\images\\slice_123.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_123.png",
+      "image_sha256": "343ca810a99ba748d8bb5fe826e52298c9d09a42ab1d0e25b68e26903f44867f",
+      "mask_sha256": "ccb548e9896407a756f94d99b2d731676de44850c0f9e3f69475fcd1ea221fb9",
+      "image_bytes": 194221,
+      "mask_bytes": 20838
+    },
+    {
+      "id": "slice_124",
+      "image": "D:\\MTLUnet\\images\\slice_124.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_124.png",
+      "image_sha256": "5bce8907dd45d8acb486d1be696e097231f46d8a8072cc2399a4aef4d7911110",
+      "mask_sha256": "0327fa4a42429f939bf2a0c4eb8f3a5cf66234031dc89273388a3dfd93957b8d",
+      "image_bytes": 194854,
+      "mask_bytes": 20940
+    },
+    {
+      "id": "slice_125",
+      "image": "D:\\MTLUnet\\images\\slice_125.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_125.png",
+      "image_sha256": "ef90032db3922570b49d7e2134feaf0a261f986b831fbcf3fc8c9710697382b3",
+      "mask_sha256": "16faab885a49e2aa752a790029a0720506257e99b2809e08ec02f3e3c555d3a0",
+      "image_bytes": 197369,
+      "mask_bytes": 20902
+    },
+    {
+      "id": "slice_126",
+      "image": "D:\\MTLUnet\\images\\slice_126.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_126.png",
+      "image_sha256": "dfd90ccf824fe64fb088e1778e3a54a68d71d86b7d4274f3abd3cad5357de488",
+      "mask_sha256": "2f18cbaa29aca54fab032b1314ce3b23b014bd73907cb838b26b28d230bfea4d",
+      "image_bytes": 192933,
+      "mask_bytes": 20980
+    },
+    {
+      "id": "slice_127",
+      "image": "D:\\MTLUnet\\images\\slice_127.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_127.png",
+      "image_sha256": "085b5a2c16d5e70b2f8013c4149b964658617b24059a856df56901cf4057cabb",
+      "mask_sha256": "3736d0ea1d135a4b1e570693c0c547bce897bfedbedfd3e546559a0f8cb2946c",
+      "image_bytes": 213916,
+      "mask_bytes": 21037
+    },
+    {
+      "id": "slice_128",
+      "image": "D:\\MTLUnet\\images\\slice_128.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_128.png",
+      "image_sha256": "ccb6cf01416411eb4634ff81817aac15079eae238adc8a9b63b6a99f1decfbeb",
+      "mask_sha256": "2494bab2bf7a3615f37dd3ff7296d6bc282501e30d1426e48eca385df6ff7c32",
+      "image_bytes": 196153,
+      "mask_bytes": 20886
+    },
+    {
+      "id": "slice_129",
+      "image": "D:\\MTLUnet\\images\\slice_129.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_129.png",
+      "image_sha256": "9174f6c74abf279ca9daf66b1307e4e519cd1e92269bc7ba7a9c58e36645830b",
+      "mask_sha256": "0d8b2ae40e80c2b4d142c15c1dbe14d9c346da8f0b6b5571066e711b777393c3",
+      "image_bytes": 192065,
+      "mask_bytes": 20705
+    },
+    {
+      "id": "slice_130",
+      "image": "D:\\MTLUnet\\images\\slice_130.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_130.png",
+      "image_sha256": "42d5eccc48848f6618de679c0f0cdef1b51b150520e99c4a7c11f192cb66cf89",
+      "mask_sha256": "16ef635a2cd65648af5ba3daac9a0364e0c5ceac855e5327dbef73c7c7b02f36",
+      "image_bytes": 196977,
+      "mask_bytes": 20731
+    },
+    {
+      "id": "slice_131",
+      "image": "D:\\MTLUnet\\images\\slice_131.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_131.png",
+      "image_sha256": "5c751a73e3ca8c64bf4dc5812ee435419d6bbe0a48ea7773e24131edf6f575a9",
+      "mask_sha256": "a34673215c644e77926818eea56299c9fdb67fb0b20f63949fbec28486601a48",
+      "image_bytes": 190349,
+      "mask_bytes": 20647
+    },
+    {
+      "id": "slice_132",
+      "image": "D:\\MTLUnet\\images\\slice_132.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_132.png",
+      "image_sha256": "27f9d619deb120897c92357fa4d541e1ae286186dea14b65b09ec2d3c49dad7e",
+      "mask_sha256": "8f59e2c69a786e9876c7e40863275bbf00095259250b8af24ebe4ce75b24dc2c",
+      "image_bytes": 194746,
+      "mask_bytes": 20771
+    },
+    {
+      "id": "slice_133",
+      "image": "D:\\MTLUnet\\images\\slice_133.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_133.png",
+      "image_sha256": "88fd260d3c52271c4f4fe42d6ca9b7c8c531db13ab10d413e6cbb9a22aa508e0",
+      "mask_sha256": "d98e48acc0ed99e69484b5931516e10fcd86c770a29f4e23e8be720c071a6094",
+      "image_bytes": 184763,
+      "mask_bytes": 20901
+    },
+    {
+      "id": "slice_134",
+      "image": "D:\\MTLUnet\\images\\slice_134.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_134.png",
+      "image_sha256": "78a58bdb775a263cb9e9b92a5cd32d75ebea14b54cdfae9403ae53b46f128bac",
+      "mask_sha256": "9252b66bbeeaf3a0427541b02fc57cdf53eb9b0a70c3fd90566f0b065341a4c9",
+      "image_bytes": 194104,
+      "mask_bytes": 21130
+    },
+    {
+      "id": "slice_135",
+      "image": "D:\\MTLUnet\\images\\slice_135.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_135.png",
+      "image_sha256": "7cee82de00978283ee9369969a50c0d1c87ebd88b75bd788db347ae43e0262e0",
+      "mask_sha256": "1e2c1c3f1896123f6c6ecac3055da46ffa401afe7941bb20c0de5668cee8eb33",
+      "image_bytes": 194424,
+      "mask_bytes": 20905
+    },
+    {
+      "id": "slice_136",
+      "image": "D:\\MTLUnet\\images\\slice_136.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_136.png",
+      "image_sha256": "259e62fc9b8f0783f113efc3b748722e872cda9ad1f05b9da4a13ad5fed26f40",
+      "mask_sha256": "dc6ee497a56d234fa4fca23a1f1864b0c095dd029b2f09d0dc0be27eb11726bc",
+      "image_bytes": 198007,
+      "mask_bytes": 20608
+    },
+    {
+      "id": "slice_137",
+      "image": "D:\\MTLUnet\\images\\slice_137.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_137.png",
+      "image_sha256": "c7363c48981aa9c556a0fb5574dcfe9b67b8b4f0087f13bcd284fec48b445935",
+      "mask_sha256": "51d304ead3495c913e2311598c684ca85102d82dbd8aa98e1a92247a3c7c9bdd",
+      "image_bytes": 191742,
+      "mask_bytes": 20480
+    },
+    {
+      "id": "slice_138",
+      "image": "D:\\MTLUnet\\images\\slice_138.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_138.png",
+      "image_sha256": "dc1d12e57cb664b7abf668e2b1b7e683f19ed158f7c5fcdb0e80b58d737943a4",
+      "mask_sha256": "13006c249f0988f14d306b0c741ed4855614c13b3cad058b1a59000541d9ed9c",
+      "image_bytes": 188682,
+      "mask_bytes": 20452
+    },
+    {
+      "id": "slice_139",
+      "image": "D:\\MTLUnet\\images\\slice_139.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_139.png",
+      "image_sha256": "10876a567f165666181d952e1819ad52aee2d6b0bc7284d7aa3b3c7c94d1b580",
+      "mask_sha256": "f2cc8a8a722d74ccf6218003732f98b016e42ecaf2edb88ff229f3df408a8f28",
+      "image_bytes": 192656,
+      "mask_bytes": 20094
+    },
+    {
+      "id": "slice_140",
+      "image": "D:\\MTLUnet\\images\\slice_140.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_140.png",
+      "image_sha256": "7905b4fa669a329d59a321b925dd0c6a31202d6b19855f3f7a2f1d709527c0ee",
+      "mask_sha256": "bbd0d6accee446e2e5e7dc5b2b92e43095771e736fdf34d16441f5243488bb8f",
+      "image_bytes": 190768,
+      "mask_bytes": 20127
+    },
+    {
+      "id": "slice_141",
+      "image": "D:\\MTLUnet\\images\\slice_141.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_141.png",
+      "image_sha256": "763d2b37c6b221ea7d73e47c3a5a93e85b481bf35a4a07db61bac912c0062f70",
+      "mask_sha256": "f5b58d0db6c9ad7165ca39a60d689e56d4bd61289a77f3197f890d8ec827b884",
+      "image_bytes": 193560,
+      "mask_bytes": 20219
+    },
+    {
+      "id": "slice_142",
+      "image": "D:\\MTLUnet\\images\\slice_142.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_142.png",
+      "image_sha256": "edc9196bae45caaa04203892ef413d2d27ffd8b6a08f174d019b7b6e6422894f",
+      "mask_sha256": "1324d6ebfa281c23473bcf7a8584e1c238828faf60a1d2bb827312dd2d30f7ef",
+      "image_bytes": 187275,
+      "mask_bytes": 20152
+    },
+    {
+      "id": "slice_143",
+      "image": "D:\\MTLUnet\\images\\slice_143.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_143.png",
+      "image_sha256": "acc18d2ebf5e22add49f5cb71ff779d88b1a64be20bb4b235e956b1b866661d3",
+      "mask_sha256": "fc1f215485c8ff4feb5cc0631533908b707116dd5346e87da2befe797787a035",
+      "image_bytes": 190621,
+      "mask_bytes": 20094
+    },
+    {
+      "id": "slice_144",
+      "image": "D:\\MTLUnet\\images\\slice_144.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_144.png",
+      "image_sha256": "ec6063021d5f279da96dbc536fd6cb1fb67aa3f91040d16cba41ac714a5556a2",
+      "mask_sha256": "28e40761b4a560380ef0d20cb3552068bf3bc15a3cb1803ff98f87e8b790867d",
+      "image_bytes": 179840,
+      "mask_bytes": 20387
+    },
+    {
+      "id": "slice_145",
+      "image": "D:\\MTLUnet\\images\\slice_145.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_145.png",
+      "image_sha256": "f3d770576d5891d9e32008b01817b8472a5ace492e6fd7d815e93eaadd5efcd6",
+      "mask_sha256": "331718459e511e6904647624ea738c5921fb6707b532771069ddd04ed4bb3c8b",
+      "image_bytes": 195105,
+      "mask_bytes": 20215
+    },
+    {
+      "id": "slice_146",
+      "image": "D:\\MTLUnet\\images\\slice_146.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_146.png",
+      "image_sha256": "54f9c2eb024eff8d4d724a9be927b6d9e914de80099d8f168e571f3aadd7de14",
+      "mask_sha256": "6cd88d1fa6a5905ead7fb62fcc3acbe0b494c2c9e67888f35bb54cdb34b68c8e",
+      "image_bytes": 194634,
+      "mask_bytes": 20438
+    },
+    {
+      "id": "slice_147",
+      "image": "D:\\MTLUnet\\images\\slice_147.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_147.png",
+      "image_sha256": "eaf5924d4a17d8c9d917aa3acfc52c5bb67de47b9dc172fb656dd95686fd87a9",
+      "mask_sha256": "f4f8cfe5c0ba4de153d4ae15b4bd4e50c469814f46b1fe86b17969edb6fe608f",
+      "image_bytes": 187421,
+      "mask_bytes": 20357
+    },
+    {
+      "id": "slice_148",
+      "image": "D:\\MTLUnet\\images\\slice_148.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_148.png",
+      "image_sha256": "98208c8578b7d3f03a3efb5e2b25e12d7c5d16689a143f550449b7272d79c912",
+      "mask_sha256": "4f9a1bef5cf6983c301a3a03279d2be88314faff74ca40cf3a0656406d6b4c67",
+      "image_bytes": 184168,
+      "mask_bytes": 20454
+    },
+    {
+      "id": "slice_149",
+      "image": "D:\\MTLUnet\\images\\slice_149.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_149.png",
+      "image_sha256": "5c459b207b68d3044d5c0a267324354ef02e851d3aec2271ccfc3499c8641dc4",
+      "mask_sha256": "d985c02f8627fad49058b483f7d33564370cf3427f59d2a8d0c19413a11ec705",
+      "image_bytes": 183378,
+      "mask_bytes": 20721
+    },
+    {
+      "id": "slice_150",
+      "image": "D:\\MTLUnet\\images\\slice_150.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_150.png",
+      "image_sha256": "b1477a5b0b7ce195b314e9b70143bd9b7a305f6a6762565dd5eb6db7fda20ec1",
+      "mask_sha256": "970b0413c9e9eb8ecacd9c0dfb0eea76def4ec74f0f26294406b7308ed31364e",
+      "image_bytes": 187409,
+      "mask_bytes": 20536
+    },
+    {
+      "id": "slice_151",
+      "image": "D:\\MTLUnet\\images\\slice_151.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_151.png",
+      "image_sha256": "477c97261291c99197def9d731e305d3ecf3c9f5569a8f5ecd02c0f173d561c0",
+      "mask_sha256": "28c800ab61b32e4c9c26b9e35506c0719eba470b5a50bd04915e91915ba98f6d",
+      "image_bytes": 189238,
+      "mask_bytes": 20351
+    },
+    {
+      "id": "slice_152",
+      "image": "D:\\MTLUnet\\images\\slice_152.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_152.png",
+      "image_sha256": "46bcf823b47c7684d698177cc1374f858dafbf9d8db8f020c3aaa8ab9eb6ea24",
+      "mask_sha256": "d81d315dc848b18adf7c593b555814b4e72f9991f18dd5c786577a182dd7755a",
+      "image_bytes": 190541,
+      "mask_bytes": 20123
+    },
+    {
+      "id": "slice_153",
+      "image": "D:\\MTLUnet\\images\\slice_153.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_153.png",
+      "image_sha256": "2ec9001d0e8f3cce15c5110758cb236a1f31145867943298ddd8db3d0da7c1e3",
+      "mask_sha256": "601eb3a5e74944975c8cdbda79e249ce58341e2b2eab17dd42d8b3ce1fc46753",
+      "image_bytes": 185240,
+      "mask_bytes": 20011
+    },
+    {
+      "id": "slice_154",
+      "image": "D:\\MTLUnet\\images\\slice_154.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_154.png",
+      "image_sha256": "6672059613717d039e0fa050132bae785935f7a69a3451f5d820aa9414467aa9",
+      "mask_sha256": "3c7f5a17216d4567b78323189bb8005fa0cb43b85d1be374cf3c3e1d7a7704f3",
+      "image_bytes": 189039,
+      "mask_bytes": 19760
+    },
+    {
+      "id": "slice_155",
+      "image": "D:\\MTLUnet\\images\\slice_155.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_155.png",
+      "image_sha256": "4e16a6fdbe4e6ae7a5c77be4d8e893e3c4d2ac1219ee91d67b85b07030ff144e",
+      "mask_sha256": "b5b44115ac5e1a8b048a178b9b60c92ce1dce55201434c51d6aa4832d9ebdb38",
+      "image_bytes": 191651,
+      "mask_bytes": 19691
+    },
+    {
+      "id": "slice_156",
+      "image": "D:\\MTLUnet\\images\\slice_156.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_156.png",
+      "image_sha256": "b4df8d70c1c41487dedaa4fe2f838a3f3252294e464e09322da2c6b08b5dcfeb",
+      "mask_sha256": "177d57d9fe6adbb9d72a16dccbe80df9010a6a3ea8c1448bf82d37991167dda2",
+      "image_bytes": 196813,
+      "mask_bytes": 20054
+    },
+    {
+      "id": "slice_157",
+      "image": "D:\\MTLUnet\\images\\slice_157.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_157.png",
+      "image_sha256": "650462601661900535a8520e4e3b0cc7db3bf5ee66d3fa9df426bd553cb562f9",
+      "mask_sha256": "471ca55b1b0623dc1d58fa4b7336b5ed8c4d5d05c64c4928b7245691a1186d41",
+      "image_bytes": 190186,
+      "mask_bytes": 19929
+    },
+    {
+      "id": "slice_158",
+      "image": "D:\\MTLUnet\\images\\slice_158.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_158.png",
+      "image_sha256": "49f64da2c946edf22d415adb530ebd029acf2b76a40707057dca2d443a762606",
+      "mask_sha256": "5c8865d758e5c0922463484879ca50d12e3155dd420142a79a2b6fb398024fd7",
+      "image_bytes": 192133,
+      "mask_bytes": 19970
+    },
+    {
+      "id": "slice_159",
+      "image": "D:\\MTLUnet\\images\\slice_159.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_159.png",
+      "image_sha256": "a82054d9f7c62b7bbb53c11ad4deec07d5da01773595bcec9fb85a32e518870c",
+      "mask_sha256": "24e903427023daf3b13b72f851130edc80090b0341bbde91fd519929ab6a8419",
+      "image_bytes": 189856,
+      "mask_bytes": 20001
+    },
+    {
+      "id": "slice_160",
+      "image": "D:\\MTLUnet\\images\\slice_160.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_160.png",
+      "image_sha256": "658bafb60a37a66d22ae281e1b754beb19b7d861355f1952dd713595693b9190",
+      "mask_sha256": "5723de20abf6fd2504e2faf3ffdd211df55b01e79084ce6e5319dccef9d3478b",
+      "image_bytes": 196899,
+      "mask_bytes": 19965
+    },
+    {
+      "id": "slice_161",
+      "image": "D:\\MTLUnet\\images\\slice_161.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_161.png",
+      "image_sha256": "872f6de2be794b864f579c55747e1c877a12e0404136b7fb3423690e8d85ad4c",
+      "mask_sha256": "48e4ef9fccc8fdf5da044229b51654ab76f249fb12eaf45b1eb8a10a8603f4d5",
+      "image_bytes": 188540,
+      "mask_bytes": 19905
+    },
+    {
+      "id": "slice_162",
+      "image": "D:\\MTLUnet\\images\\slice_162.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_162.png",
+      "image_sha256": "73135b67bcd2f7e69a373510788e313adfb45c16ff1ceb27f36003d2071961a4",
+      "mask_sha256": "7acce5fe24853ae027d9de819e49af3a20345cea554901383f17e727c4144d37",
+      "image_bytes": 190625,
+      "mask_bytes": 19841
+    },
+    {
+      "id": "slice_163",
+      "image": "D:\\MTLUnet\\images\\slice_163.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_163.png",
+      "image_sha256": "9cb9c100e19cfe5bd7e74c786a529071337a2701b1e833649693985374042885",
+      "mask_sha256": "08ea5e29ac82135e18d0c221a9d0748ff94c0b60ff0986f900d1d36d5c017bd5",
+      "image_bytes": 185816,
+      "mask_bytes": 19609
+    },
+    {
+      "id": "slice_164",
+      "image": "D:\\MTLUnet\\images\\slice_164.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_164.png",
+      "image_sha256": "2ef0807b1bb5bd3839db002958461e7087da1ac50bddeb044195fa9e26b8a50b",
+      "mask_sha256": "7ba4922be01c99dbabe2b7bfc599f77eb4afd1be896bbd76febc13836c897002",
+      "image_bytes": 187072,
+      "mask_bytes": 19659
+    },
+    {
+      "id": "slice_165",
+      "image": "D:\\MTLUnet\\images\\slice_165.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_165.png",
+      "image_sha256": "5c99ab7640e00a2891dc44975c8eac58f18b3da1839a5e4e53fbc85762d0271f",
+      "mask_sha256": "126c80132e1a7eca984de24e3034a8422e06485c6d1749003d299f771aeb5d84",
+      "image_bytes": 190084,
+      "mask_bytes": 19311
+    },
+    {
+      "id": "slice_166",
+      "image": "D:\\MTLUnet\\images\\slice_166.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_166.png",
+      "image_sha256": "0febcea387f505dcd3c7d9ed0a8d6cab76fba93230eabb1d0e609da1591cb0aa",
+      "mask_sha256": "7541d64c73c9d837f8cd91b7a121cbdecc0163dc661318f25a8f2e6d538cd46a",
+      "image_bytes": 184435,
+      "mask_bytes": 19034
+    },
+    {
+      "id": "slice_167",
+      "image": "D:\\MTLUnet\\images\\slice_167.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_167.png",
+      "image_sha256": "adc8932d8868b131afadd834e61189b0023beebb4bd62edd29d7926a32724d56",
+      "mask_sha256": "b5d13f0748600731f80562f0307d449f476532c6186e72226b7b458b8afbc8cd",
+      "image_bytes": 184997,
+      "mask_bytes": 18892
+    },
+    {
+      "id": "slice_168",
+      "image": "D:\\MTLUnet\\images\\slice_168.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_168.png",
+      "image_sha256": "eb34abd6b4e9eccf63faea444b2eb7f7bfd7dfe4376613456265e0844832d71a",
+      "mask_sha256": "cb6a284bd7f0462c6dedac2d2aff648c0b62dc15055265b67435ca7af53f66f0",
+      "image_bytes": 186365,
+      "mask_bytes": 18995
+    },
+    {
+      "id": "slice_169",
+      "image": "D:\\MTLUnet\\images\\slice_169.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_169.png",
+      "image_sha256": "6e40a390ba644c3ef1f414bf40972ebda8a2986425f8dd5af18493195955f666",
+      "mask_sha256": "459494b2e7a2d24644c5bf35ea20b1c3d900789d8c0478b45b68840cb9aee32b",
+      "image_bytes": 187420,
+      "mask_bytes": 19042
+    },
+    {
+      "id": "slice_170",
+      "image": "D:\\MTLUnet\\images\\slice_170.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_170.png",
+      "image_sha256": "d04ddc79383be69f08603dff93b83aa02cbb39718929dcc5913e885975c96c83",
+      "mask_sha256": "3e15298dec222833a1b736558e5671498a96c83ce3cdb9b9231104a45b01ad84",
+      "image_bytes": 187498,
+      "mask_bytes": 19123
+    },
+    {
+      "id": "slice_171",
+      "image": "D:\\MTLUnet\\images\\slice_171.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_171.png",
+      "image_sha256": "4c7bb164ab9e4c89c08d35635f9d722fd3bbe73f2f14f306110cda1a22144421",
+      "mask_sha256": "17736917d9c6e49234a5da49b1fcc8b2e8f4332ff5aa77fd6503fbbe13988a24",
+      "image_bytes": 193013,
+      "mask_bytes": 19370
+    },
+    {
+      "id": "slice_172",
+      "image": "D:\\MTLUnet\\images\\slice_172.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_172.png",
+      "image_sha256": "b830e137f0e033a1dac61b93d58029063e0208a67d3e42ec54f89d4dee6ef962",
+      "mask_sha256": "a27ef660b2029b8b13ce0afdbc1cadb4d4e241b16e0bf7a2e77bcdafe15e1430",
+      "image_bytes": 189811,
+      "mask_bytes": 19242
+    },
+    {
+      "id": "slice_173",
+      "image": "D:\\MTLUnet\\images\\slice_173.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_173.png",
+      "image_sha256": "3985b7b6096679e820e3d0b56bdbd08c2cbd9688589c3457c98a3869c1ce9ff2",
+      "mask_sha256": "c66a534fbeb881fbc4bc097b6787ac29036aefa9f513908b66dc6c295b8d41f1",
+      "image_bytes": 188526,
+      "mask_bytes": 19548
+    },
+    {
+      "id": "slice_174",
+      "image": "D:\\MTLUnet\\images\\slice_174.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_174.png",
+      "image_sha256": "fbd7606963cd219cb78b1655018f2374e35adf39e5dfd1d6e42c8c8bb4c48d33",
+      "mask_sha256": "16990efe52e3eeab5114295fde4835e0cd286d1a9ff4797647dd836291272bf3",
+      "image_bytes": 189343,
+      "mask_bytes": 19412
+    },
+    {
+      "id": "slice_175",
+      "image": "D:\\MTLUnet\\images\\slice_175.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_175.png",
+      "image_sha256": "4d5213db3f28093195c1aba8a4af93fc926d87a3e7adf65ace635ceea7fb6707",
+      "mask_sha256": "18e359a12a19c0d7e9bb56b28232a8cc12e7516f66da4fe8ace9b8a9abaa5387",
+      "image_bytes": 192424,
+      "mask_bytes": 19591
+    },
+    {
+      "id": "slice_176",
+      "image": "D:\\MTLUnet\\images\\slice_176.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_176.png",
+      "image_sha256": "244fb15c9f49910148decfde7bde3ee66dd0e451a158fa02a5f3d1e21f3c2be5",
+      "mask_sha256": "0e1a6327956f975f2cbac349a4cebd8cb31f70982dfb97977b83f08989f74082",
+      "image_bytes": 205063,
+      "mask_bytes": 19741
+    },
+    {
+      "id": "slice_177",
+      "image": "D:\\MTLUnet\\images\\slice_177.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_177.png",
+      "image_sha256": "a107578a183db320a6519038bfbc7e68e423c0c8a720c89e05df5e2ac19fb46e",
+      "mask_sha256": "d7c99acfcf037deb6f9223766adf65f974a4747a1a7a930983e0ba2466b47857",
+      "image_bytes": 184929,
+      "mask_bytes": 19835
+    },
+    {
+      "id": "slice_178",
+      "image": "D:\\MTLUnet\\images\\slice_178.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_178.png",
+      "image_sha256": "7d7ee5560084d4041dfb3cef816858ac614e9a3bf3f69ab3dd639b4fbeb07ca3",
+      "mask_sha256": "7aa3da69cac10d084b1f133e3a7d6a4daff3d52a9888fde5f4e9e13b5e551a1f",
+      "image_bytes": 193296,
+      "mask_bytes": 20214
+    },
+    {
+      "id": "slice_179",
+      "image": "D:\\MTLUnet\\images\\slice_179.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_179.png",
+      "image_sha256": "195dfa43be234ebef29c0dc31b46fcc0f6e3cc86462cba4bd6e93a8452c49d7e",
+      "mask_sha256": "c6852facd88708aef92605a835eea5b15b04e85d36860e191147993e0ebf4463",
+      "image_bytes": 196456,
+      "mask_bytes": 20486
+    },
+    {
+      "id": "slice_180",
+      "image": "D:\\MTLUnet\\images\\slice_180.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_180.png",
+      "image_sha256": "766e0b2d52b9270ab5867e050beea322b54c729207803816784ca01848799044",
+      "mask_sha256": "8f9c1a07eb6f1e745f5858269e7924a8364a9ad064396e185a05eec4a0c76227",
+      "image_bytes": 184850,
+      "mask_bytes": 20395
+    },
+    {
+      "id": "slice_181",
+      "image": "D:\\MTLUnet\\images\\slice_181.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_181.png",
+      "image_sha256": "4d96d380afbd80fadb5ff0b1855900c2e8420d5986871bc5185fe412071d020d",
+      "mask_sha256": "cbe2c084a01667a54297b37472802affe10f44eb5e5ab3680a880e3696d5c6de",
+      "image_bytes": 191154,
+      "mask_bytes": 20564
+    },
+    {
+      "id": "slice_182",
+      "image": "D:\\MTLUnet\\images\\slice_182.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_182.png",
+      "image_sha256": "38c3bc27e9845dc9ab8f63938b7beccf89818338d121162b1762e5235a57a8a1",
+      "mask_sha256": "ca69303a868ff60bc0d5827e6596d0b230dc287010ceb899f8c36d46d546db4a",
+      "image_bytes": 188863,
+      "mask_bytes": 20224
+    },
+    {
+      "id": "slice_183",
+      "image": "D:\\MTLUnet\\images\\slice_183.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_183.png",
+      "image_sha256": "ce4261343c23c4712ad30b884ba9661fd0285646eec8e27c15ce5ad25aea8f86",
+      "mask_sha256": "f741bb5aa69b6130d6ea694029c35b575a22703af3800f518f8b860a47ba222b",
+      "image_bytes": 192367,
+      "mask_bytes": 20523
+    },
+    {
+      "id": "slice_184",
+      "image": "D:\\MTLUnet\\images\\slice_184.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_184.png",
+      "image_sha256": "750af6eb80778509b0f7aeaaee0736d46c8fe9e7777d3caa858df28f82dd4b66",
+      "mask_sha256": "50c0c0685f46b967ef7572f7f97cb8e40d00ad1df2ebb83a47cc6d4942f89839",
+      "image_bytes": 186735,
+      "mask_bytes": 20365
+    },
+    {
+      "id": "slice_185",
+      "image": "D:\\MTLUnet\\images\\slice_185.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_185.png",
+      "image_sha256": "507ff375e5beb4d1b2e2d9505213fe0f9d0ecca24839f445706b0b33b46efdc1",
+      "mask_sha256": "6f2a27ff1a9c30830afba4c8e3e004833d445d330f86ce3f8ad9a3bc1a13f54a",
+      "image_bytes": 192491,
+      "mask_bytes": 20185
+    },
+    {
+      "id": "slice_186",
+      "image": "D:\\MTLUnet\\images\\slice_186.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_186.png",
+      "image_sha256": "c6f60d226aa675803b6939bc508bc99b21079529bfb9444fe82285fee7cf8ae9",
+      "mask_sha256": "f73073668d0720a0687bc32df4e5f5662307e900d089146694902408e41a0a66",
+      "image_bytes": 194239,
+      "mask_bytes": 20098
+    },
+    {
+      "id": "slice_187",
+      "image": "D:\\MTLUnet\\images\\slice_187.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_187.png",
+      "image_sha256": "9f9e9a11ed6c11f3338a8e166097a4abbf0889ec5982b4022f42f9f08af1d035",
+      "mask_sha256": "2aaa2014aa95b3c1cfe8a8261650cdcda5328fa12ca81f07f904bec4c2b0accb",
+      "image_bytes": 197780,
+      "mask_bytes": 20041
+    },
+    {
+      "id": "slice_188",
+      "image": "D:\\MTLUnet\\images\\slice_188.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_188.png",
+      "image_sha256": "3d4b53bb52aba01ed78e91d72f4c45f921d71262d6679945a86f0ace7f87b201",
+      "mask_sha256": "f0003d5e0cce2200e54ede32a8cd4027d86c6117eb2e93fc3a04f27b18844f30",
+      "image_bytes": 194456,
+      "mask_bytes": 19938
+    },
+    {
+      "id": "slice_189",
+      "image": "D:\\MTLUnet\\images\\slice_189.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_189.png",
+      "image_sha256": "4e54cabf93b1bb54679009b43e1224d96b6ca17916f9b64faad693cf169005e0",
+      "mask_sha256": "19b1ee3b768c13a0c9a0673b3d934af0afbc578a5f286c2461397e6039c435b5",
+      "image_bytes": 192528,
+      "mask_bytes": 19861
+    },
+    {
+      "id": "slice_190",
+      "image": "D:\\MTLUnet\\images\\slice_190.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_190.png",
+      "image_sha256": "7f320cf92013815a80ee97efa3fddfa6a162ffbe6ba5b1677809d090c11c0080",
+      "mask_sha256": "e4df066f649b255808dce9241712f9389a4d6cd3903033b3cff7610530922a48",
+      "image_bytes": 192240,
+      "mask_bytes": 19714
+    },
+    {
+      "id": "slice_191",
+      "image": "D:\\MTLUnet\\images\\slice_191.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_191.png",
+      "image_sha256": "035f6041cc6b388b46d803f0fcd7e553b5b990ba4df3e6f767a052c67577e123",
+      "mask_sha256": "8a2f9c1d4fb284443933e1dee964416d2724e1b43afee0cae94a272fc3def373",
+      "image_bytes": 192654,
+      "mask_bytes": 19587
+    },
+    {
+      "id": "slice_192",
+      "image": "D:\\MTLUnet\\images\\slice_192.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_192.png",
+      "image_sha256": "c2d3a6669b220fae70259c5f08fca979b3b316f9729a428b23b6f1d152144148",
+      "mask_sha256": "179590949a0a4dfbc3418d7f2dacba3d320a3e6886f47549146eaa394b5fe82f",
+      "image_bytes": 193394,
+      "mask_bytes": 19443
+    },
+    {
+      "id": "slice_193",
+      "image": "D:\\MTLUnet\\images\\slice_193.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_193.png",
+      "image_sha256": "a21115be775a3c8578efd15ad42e39861e326cdb2d564b5ba73c5d6ea370e934",
+      "mask_sha256": "4855143a00262769931021a8b2ebf9357ca6ac5934fd26ef96d7f48d658a8d66",
+      "image_bytes": 189448,
+      "mask_bytes": 19597
+    },
+    {
+      "id": "slice_194",
+      "image": "D:\\MTLUnet\\images\\slice_194.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_194.png",
+      "image_sha256": "5b559caf0a7af54cb5431c73405a658e3ab94f3a2b4e6fbb0a11905337496e20",
+      "mask_sha256": "55e2aebe6b0d3ac011c705d84349d8d2137aefcb4443512b083018547440392d",
+      "image_bytes": 188518,
+      "mask_bytes": 19692
+    },
+    {
+      "id": "slice_195",
+      "image": "D:\\MTLUnet\\images\\slice_195.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_195.png",
+      "image_sha256": "4a98a8b81b8a242cf50b1c002bcb76219f7de187231d3751c6cda273f26f4e65",
+      "mask_sha256": "b120af14674b30c10f886130eb4f2e6de8f6f578d22e4b78c2676c37a17bd9d6",
+      "image_bytes": 189836,
+      "mask_bytes": 19569
+    },
+    {
+      "id": "slice_196",
+      "image": "D:\\MTLUnet\\images\\slice_196.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_196.png",
+      "image_sha256": "1a35dec875143071021f3e0cb04b27ebdd019d745af9006fa2471bc4806d155a",
+      "mask_sha256": "ac61749e0268c6980e4a2d5f12fd62b7fe02984c5842b651174af7bb360f78dd",
+      "image_bytes": 189727,
+      "mask_bytes": 19703
+    },
+    {
+      "id": "slice_197",
+      "image": "D:\\MTLUnet\\images\\slice_197.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_197.png",
+      "image_sha256": "819bba078d22751e8089f42ab01330186999fa1b4fe3c5a96559bc32fa3e1949",
+      "mask_sha256": "c89272dedd9d55ac5e7c5d9db529984c39374b9395e0cb058e2770f3c09c4dc5",
+      "image_bytes": 194000,
+      "mask_bytes": 19564
+    },
+    {
+      "id": "slice_198",
+      "image": "D:\\MTLUnet\\images\\slice_198.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_198.png",
+      "image_sha256": "f79deb4bd6d3dea65e1c69e3e9af1b1082e3ae8048d6b41711a9a23d110028d1",
+      "mask_sha256": "380e58b439782c871e888f6bdce9b59c2477ee57eae6e4366d58c6389c637a21",
+      "image_bytes": 186820,
+      "mask_bytes": 19677
+    },
+    {
+      "id": "slice_199",
+      "image": "D:\\MTLUnet\\images\\slice_199.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_199.png",
+      "image_sha256": "9dd2b5983c32c7fdce7a86e1052519e682beb20d48e8c96d22b0cbd0d4ebbc04",
+      "mask_sha256": "61beb8af2fb358f36bac8c058a2355703fa6c2de3ac9b6a1250ff6237c03bfea",
+      "image_bytes": 189011,
+      "mask_bytes": 19545
+    },
+    {
+      "id": "slice_200",
+      "image": "D:\\MTLUnet\\images\\slice_200.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_200.png",
+      "image_sha256": "dbd7e9c7a3b1b42a751c7dd7e1a26626289fe9de22908145b64b7404181d3322",
+      "mask_sha256": "bf11c423c2574487fde4e6efc555f5537a39050813b0d429aecefa29dcf0e28f",
+      "image_bytes": 186255,
+      "mask_bytes": 19689
+    },
+    {
+      "id": "slice_201",
+      "image": "D:\\MTLUnet\\images\\slice_201.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_201.png",
+      "image_sha256": "1875175f91ed28c5007af8e360490d97e8d2a5cffca040f376bf6e0492f96958",
+      "mask_sha256": "6267110047c0582d3ff71e14be718196ab27502a5cbb73bd4c1cb9d5ccc9596b",
+      "image_bytes": 200168,
+      "mask_bytes": 19676
+    },
+    {
+      "id": "slice_202",
+      "image": "D:\\MTLUnet\\images\\slice_202.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_202.png",
+      "image_sha256": "0896666a12cbf65e907ba17088e211f099617af04d03ce7a91b93031fbbb06a6",
+      "mask_sha256": "eae10067a5efb7da21c140f173d7235ff7463d2007cbc98bb6fbf72453f6599f",
+      "image_bytes": 198832,
+      "mask_bytes": 19655
+    },
+    {
+      "id": "slice_203",
+      "image": "D:\\MTLUnet\\images\\slice_203.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_203.png",
+      "image_sha256": "358e1187f2ff81830fa1424c7c10e1a03ade1d2e2caa9aac931e551ba4d4a36f",
+      "mask_sha256": "b162b7cc6e502497e1458fe1246815a4f379d66e1f40641953de60935564efd1",
+      "image_bytes": 194118,
+      "mask_bytes": 19703
+    },
+    {
+      "id": "slice_204",
+      "image": "D:\\MTLUnet\\images\\slice_204.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_204.png",
+      "image_sha256": "a020c473a0b2f4b5d6c0e3bb74dbf002a9729af429127b8bb37c26f7aab81eae",
+      "mask_sha256": "dbc4eeff89e256f35b82d6270da95c80218542d92ef4bacf296d88101d97932a",
+      "image_bytes": 179475,
+      "mask_bytes": 19858
+    },
+    {
+      "id": "slice_205",
+      "image": "D:\\MTLUnet\\images\\slice_205.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_205.png",
+      "image_sha256": "5359131afb1406ca33eb3dd67b20e16d36d9da7c0ace2ab18b94558a6074e7bc",
+      "mask_sha256": "d841ab71bc46cfe4552a03533d8ae5c1667f61f784ab9f229cf7ce09cac2b455",
+      "image_bytes": 184522,
+      "mask_bytes": 20104
+    },
+    {
+      "id": "slice_206",
+      "image": "D:\\MTLUnet\\images\\slice_206.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_206.png",
+      "image_sha256": "746883bf8ff61bf77b3db75bcb94bb0a3d6749d2c1592c8f3a958168074e22e0",
+      "mask_sha256": "885ad0ed3a54e2064dbcd35029a289f34272ed256d3a820719043ece7d698768",
+      "image_bytes": 190674,
+      "mask_bytes": 19868
+    },
+    {
+      "id": "slice_207",
+      "image": "D:\\MTLUnet\\images\\slice_207.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_207.png",
+      "image_sha256": "cf9f32f12d6e9965b1c7d198090a71978d713996ada4a7284d477c7bf6b6d0bc",
+      "mask_sha256": "2e5ea51f2b69d308e2635f9713867555adbf30dc5bb8a5842355fbb86d5de6ff",
+      "image_bytes": 191869,
+      "mask_bytes": 20072
+    },
+    {
+      "id": "slice_208",
+      "image": "D:\\MTLUnet\\images\\slice_208.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_208.png",
+      "image_sha256": "eaa92864005feb3685ec3b1f3d752bbe179e4e763d1ec37205099a563e90993d",
+      "mask_sha256": "6cb01e6ec6e629e04e2d5c76fe5423467ccb63407d85532bb82938942f4aca22",
+      "image_bytes": 190121,
+      "mask_bytes": 20076
+    },
+    {
+      "id": "slice_209",
+      "image": "D:\\MTLUnet\\images\\slice_209.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_209.png",
+      "image_sha256": "50f6c5027aa837a88f382d908af355642042e7949e7a796cc6a1d36113a91d85",
+      "mask_sha256": "d877021f6fbb1f506d47785d39be1c06424e36e6ac6e4ecb6186974ed846bfc4",
+      "image_bytes": 189084,
+      "mask_bytes": 20203
+    },
+    {
+      "id": "slice_210",
+      "image": "D:\\MTLUnet\\images\\slice_210.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_210.png",
+      "image_sha256": "582f64395992fa3c76aed10b08b3f02b4e2444ea6fd8621909ded90f17aefab7",
+      "mask_sha256": "6641ebd22c177d02d5e89ea06ee3f05104d5665c3f6bb7c8d21ee9b7c228b8e0",
+      "image_bytes": 189987,
+      "mask_bytes": 20087
+    },
+    {
+      "id": "slice_211",
+      "image": "D:\\MTLUnet\\images\\slice_211.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_211.png",
+      "image_sha256": "f76790f80aa930a635059676b12ae64b3186c53f9e73ad231c7e5184affec371",
+      "mask_sha256": "65697085787810b4a33da36a58e8c049444ffad5dfd0f9afef2efd1357682d08",
+      "image_bytes": 190537,
+      "mask_bytes": 19879
+    },
+    {
+      "id": "slice_212",
+      "image": "D:\\MTLUnet\\images\\slice_212.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_212.png",
+      "image_sha256": "c991faa5f3c2db323ca7295db3312b16cd405c7541e8b473adc9a7974de99e89",
+      "mask_sha256": "dc32377d1fad4205b81fd2a21ad670216b06a23a1e9b43252bad313d03291109",
+      "image_bytes": 189015,
+      "mask_bytes": 19948
+    },
+    {
+      "id": "slice_213",
+      "image": "D:\\MTLUnet\\images\\slice_213.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_213.png",
+      "image_sha256": "f1de12228b9f0baffb32e4718b105b83dcd1bddf46d27a8042514c4ac09aaac0",
+      "mask_sha256": "6b4021540706ee205c2da7a4101c7674351a13cf9550d816cdd57fdf4806b1f0",
+      "image_bytes": 190175,
+      "mask_bytes": 20003
+    },
+    {
+      "id": "slice_214",
+      "image": "D:\\MTLUnet\\images\\slice_214.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_214.png",
+      "image_sha256": "597a7c0438443cc7b6ecaf67ac0b8b168c4106570122ab02567301ad77aeb401",
+      "mask_sha256": "da1172b81f8233753200e6553885b2f3b0c37484ba118245d1f8bb6d008ee881",
+      "image_bytes": 189078,
+      "mask_bytes": 19914
+    },
+    {
+      "id": "slice_215",
+      "image": "D:\\MTLUnet\\images\\slice_215.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_215.png",
+      "image_sha256": "ddb2e8353bdadf82b142998a994e64dd9304e58d136c9e1c6b3dd1d876a5ab3a",
+      "mask_sha256": "047a4dbd08d340591e62a2c06971e281bf53ac865a6668bada7c25681ba1cd4b",
+      "image_bytes": 191428,
+      "mask_bytes": 19801
+    },
+    {
+      "id": "slice_216",
+      "image": "D:\\MTLUnet\\images\\slice_216.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_216.png",
+      "image_sha256": "78e23efbb84dc90a4bb792ace735ec3ce89c9f23a5e683d14d88fa34345bfb36",
+      "mask_sha256": "cf351bc77c2cdec0119172f6bbc714c2a0e0dc3727228ed16467e89485ff0063",
+      "image_bytes": 189546,
+      "mask_bytes": 19778
+    },
+    {
+      "id": "slice_217",
+      "image": "D:\\MTLUnet\\images\\slice_217.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_217.png",
+      "image_sha256": "6c35957b71c50dc3d675e9a0bcb3f695f435976da8bc434f2cc7d25b76d018d1",
+      "mask_sha256": "b44aaaba7b529f8c5b440fef8801e40e4ab57fe34c4cbc17cb7123821878b493",
+      "image_bytes": 189378,
+      "mask_bytes": 19545
+    },
+    {
+      "id": "slice_218",
+      "image": "D:\\MTLUnet\\images\\slice_218.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_218.png",
+      "image_sha256": "a011c7c63442ea11159c0afcb22d4fdf5ec2e494654ec24af77bb178560c4a53",
+      "mask_sha256": "64540df8e1f07a06425cf7c52dbee0d1042cf24513f26c029a15c364039d7b83",
+      "image_bytes": 190521,
+      "mask_bytes": 19513
+    },
+    {
+      "id": "slice_219",
+      "image": "D:\\MTLUnet\\images\\slice_219.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_219.png",
+      "image_sha256": "754b41cf91d5ed5a96eb8db417cef9478d459e10125dd2eb498f3cb9f04d10fb",
+      "mask_sha256": "643c8937524c9d0ba3db68bbd6de9f1041c99f937268fddb9a3219b66b9048c4",
+      "image_bytes": 190532,
+      "mask_bytes": 19428
+    },
+    {
+      "id": "slice_220",
+      "image": "D:\\MTLUnet\\images\\slice_220.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_220.png",
+      "image_sha256": "507cd3f4068abd6a0c3e14c1d88e6b6626361daa321a115d816abc44a38cfbfd",
+      "mask_sha256": "3f53a703e6dc68e3f4a72d9197d5202dad61ead6c609c0f7be6f5568a1548302",
+      "image_bytes": 188903,
+      "mask_bytes": 19537
+    },
+    {
+      "id": "slice_221",
+      "image": "D:\\MTLUnet\\images\\slice_221.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_221.png",
+      "image_sha256": "896ae14294d926de9e3c7055188c4883f7110d72c3a4ef8950255cf9db3c1e0d",
+      "mask_sha256": "75b6f1335b47d980f660af3c3ad9d616072eec4b70d04fa938d78998e4ac83e5",
+      "image_bytes": 190956,
+      "mask_bytes": 19492
+    },
+    {
+      "id": "slice_222",
+      "image": "D:\\MTLUnet\\images\\slice_222.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_222.png",
+      "image_sha256": "ab5bf5eed036cefc041370e86dabb419b73ded743e66e7b8251d577072e18353",
+      "mask_sha256": "bb8952ece023ca2f9e96a7d41147b86d96d427e5cc7d447db04472a1adbf34e3",
+      "image_bytes": 190873,
+      "mask_bytes": 19685
+    },
+    {
+      "id": "slice_223",
+      "image": "D:\\MTLUnet\\images\\slice_223.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_223.png",
+      "image_sha256": "88b8b7e367434d93df1f60e793a511a0b40072af276985fb5c4a940d0f0f7dec",
+      "mask_sha256": "0ae6df2cd963c6c6f56516eb95d8547300b44422b2ea7a50e0a835e117a9a35d",
+      "image_bytes": 188342,
+      "mask_bytes": 19356
+    },
+    {
+      "id": "slice_224",
+      "image": "D:\\MTLUnet\\images\\slice_224.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_224.png",
+      "image_sha256": "1bdf414d2be4a6131857912edd277d0bb11bae9092d8539df6383469bc59b894",
+      "mask_sha256": "ffacd19d72fb5477329df016ec2a2331b98a6596ba5f931af882d8dd78af2f26",
+      "image_bytes": 190907,
+      "mask_bytes": 19443
+    },
+    {
+      "id": "slice_225",
+      "image": "D:\\MTLUnet\\images\\slice_225.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_225.png",
+      "image_sha256": "66cd76ae708ee208595c41e9f1cf63a1fa21af987a20a1e82551eba825969c56",
+      "mask_sha256": "62ebb6f00e10c2064e1bb9c1bb2ac53ad5bc28a449d5fcd4ed4bb31d7a0e0ee2",
+      "image_bytes": 195547,
+      "mask_bytes": 19249
+    },
+    {
+      "id": "slice_226",
+      "image": "D:\\MTLUnet\\images\\slice_226.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_226.png",
+      "image_sha256": "0d4b842aed94c10962af5e68228fad94fb7e649a58930575b235f2690d5dc9cf",
+      "mask_sha256": "36f31032bb3429dcdfa2c41d5cf71d0b20c099d1540ca3639ff4798cf9eb34d2",
+      "image_bytes": 191828,
+      "mask_bytes": 19185
+    },
+    {
+      "id": "slice_227",
+      "image": "D:\\MTLUnet\\images\\slice_227.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_227.png",
+      "image_sha256": "4ff36cda8086c1fde89dbd0cd60dbd7d2250290d8dc484aae333dda3725b1eff",
+      "mask_sha256": "64ae6e6b32385bc930ad674b4158ff32ed5ad8746c25260f6ac5bf72428ee672",
+      "image_bytes": 189765,
+      "mask_bytes": 19291
+    },
+    {
+      "id": "slice_228",
+      "image": "D:\\MTLUnet\\images\\slice_228.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_228.png",
+      "image_sha256": "f8a21451e1959ee239e95bdff83993a5b85f5fc42f78171caabb514661a33766",
+      "mask_sha256": "b62bcb821f9bc0394d026d8b5f99cb57220d1f3ceac56a83b3bc786b3a41ca82",
+      "image_bytes": 187976,
+      "mask_bytes": 19535
+    },
+    {
+      "id": "slice_229",
+      "image": "D:\\MTLUnet\\images\\slice_229.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_229.png",
+      "image_sha256": "d3f88efeccc57edce46e34f81c29f052e66956111c8c0f0111a2656e885baf12",
+      "mask_sha256": "f0a6e71eb5079f020c960cff768d43a0090671688121ebd994f58eba02afbb2d",
+      "image_bytes": 191109,
+      "mask_bytes": 19577
+    },
+    {
+      "id": "slice_230",
+      "image": "D:\\MTLUnet\\images\\slice_230.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_230.png",
+      "image_sha256": "263c92398443c59faddf997c0253d531055247df6335cafe34e53b444a97774a",
+      "mask_sha256": "782a26415df14f364583e6b8ce9bf7670b2c310bf81d3f5064a7e7ca9820b655",
+      "image_bytes": 194692,
+      "mask_bytes": 19829
+    },
+    {
+      "id": "slice_231",
+      "image": "D:\\MTLUnet\\images\\slice_231.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_231.png",
+      "image_sha256": "240088935ecc7c289a2910819a8cdeed64af1d085e688e37b65499ca78a8bfaf",
+      "mask_sha256": "4f2f27bb2dbbaeb79339ab0fcdd11e46f9d2486f85c71429a30ecc77fa7ab9ce",
+      "image_bytes": 188624,
+      "mask_bytes": 19879
+    },
+    {
+      "id": "slice_232",
+      "image": "D:\\MTLUnet\\images\\slice_232.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_232.png",
+      "image_sha256": "fef881ec0ccbf0ca03944694e2212ff28416877d0b776ae17a5e8897d63d1e08",
+      "mask_sha256": "52131386ad8b3fa845aab2afdc30c024b4bb2aeaccf0bbf6c6410a6252b306ca",
+      "image_bytes": 191762,
+      "mask_bytes": 20101
+    },
+    {
+      "id": "slice_233",
+      "image": "D:\\MTLUnet\\images\\slice_233.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_233.png",
+      "image_sha256": "04b819f89227bdfde3a4627e1fb507ba4f913f7a64f83d1f6289f09535b51805",
+      "mask_sha256": "9ec60eec042c3d2139457dba94812a1cd0f256433b6770c13d2a7019ea63e6f1",
+      "image_bytes": 189563,
+      "mask_bytes": 19862
+    },
+    {
+      "id": "slice_234",
+      "image": "D:\\MTLUnet\\images\\slice_234.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_234.png",
+      "image_sha256": "2cfe58e62d8f8cddd75d837d0ba6e896499632febb95d5d059481a43043e4a40",
+      "mask_sha256": "56c5598f38a473a88ae829360acbc512224e2cf8cc10fca919dc8f7c88c3e7b6",
+      "image_bytes": 187854,
+      "mask_bytes": 19843
+    },
+    {
+      "id": "slice_235",
+      "image": "D:\\MTLUnet\\images\\slice_235.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_235.png",
+      "image_sha256": "7be65015868fdb8efc0adb737059b37ddc53206c77e23f30bdf213ed41e738fc",
+      "mask_sha256": "1ed09eb72b5a586a7c09e6a835a53c3b4115806e58871bcb82aff6e41ae84bbb",
+      "image_bytes": 194004,
+      "mask_bytes": 20089
+    },
+    {
+      "id": "slice_236",
+      "image": "D:\\MTLUnet\\images\\slice_236.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_236.png",
+      "image_sha256": "4175d64a17b0e6232a0d905f03dae48d7dc58f0d3a809f8569505ca7362c4d2b",
+      "mask_sha256": "5387c11184d428d58729aa4cc3cede234cef2ab292c09770f8658ff7877149f8",
+      "image_bytes": 190698,
+      "mask_bytes": 20137
+    },
+    {
+      "id": "slice_237",
+      "image": "D:\\MTLUnet\\images\\slice_237.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_237.png",
+      "image_sha256": "900bdcd127cb3404b5e6957e096fa70fdfb5c749407471ba0fd3030037cacb8e",
+      "mask_sha256": "8be23ea50ada021f7f14dde207e60d7f25af1a823469a4c1b6efbfe377604460",
+      "image_bytes": 192058,
+      "mask_bytes": 19996
+    },
+    {
+      "id": "slice_238",
+      "image": "D:\\MTLUnet\\images\\slice_238.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_238.png",
+      "image_sha256": "c0113f5f9d0689e25731d183db8e9451c09f83fedebbad8e5bdb1ab3b8e9721e",
+      "mask_sha256": "82ec13071285ef73b276a5c217e2f4ce00e72b5a28065270de57957de781019e",
+      "image_bytes": 183584,
+      "mask_bytes": 20070
+    },
+    {
+      "id": "slice_239",
+      "image": "D:\\MTLUnet\\images\\slice_239.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_239.png",
+      "image_sha256": "9eb62821fcee4ada3474f8fa786e65db5e0672a5c32699df0e2193e0419dc3a5",
+      "mask_sha256": "3d64f8dc6737e49db7eb027b704dd46a82f53055b919cae973f421c220d3012f",
+      "image_bytes": 189148,
+      "mask_bytes": 20167
+    },
+    {
+      "id": "slice_240",
+      "image": "D:\\MTLUnet\\images\\slice_240.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_240.png",
+      "image_sha256": "91bbac0b5739a89750ad0fb02e32c16f033ec31799b284dc3c95147511dc2e6d",
+      "mask_sha256": "ce181df73580ae6e1f9e8f52be15397e5254a6e20958a3911ae5162a00cf715d",
+      "image_bytes": 185064,
+      "mask_bytes": 20257
+    },
+    {
+      "id": "slice_241",
+      "image": "D:\\MTLUnet\\images\\slice_241.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_241.png",
+      "image_sha256": "0c88851f660d4d50a19a8bf3db3a7f3c879de824d64e69d13de5ceef6256a0d6",
+      "mask_sha256": "679ef222df6d027b688ef3a82b854e7c8feecc0ec5f4fcd642e7dd70c842cc79",
+      "image_bytes": 184519,
+      "mask_bytes": 20363
+    },
+    {
+      "id": "slice_242",
+      "image": "D:\\MTLUnet\\images\\slice_242.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_242.png",
+      "image_sha256": "7d93803dde20f5553b10f08ce9fc4a6a7c075915ad9d104048957752a147ac8e",
+      "mask_sha256": "08473e25444eb0190e5f60dd4bd6b6b245a67af53f3fbd9d22327c5875d6166b",
+      "image_bytes": 195199,
+      "mask_bytes": 20288
+    },
+    {
+      "id": "slice_243",
+      "image": "D:\\MTLUnet\\images\\slice_243.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_243.png",
+      "image_sha256": "4a2df9b370f77e1c84454ef0451ccfdff663c177201f1bb413668e21ec66ba46",
+      "mask_sha256": "0e47e6e26e47a8e27f5c926b9688cae1f6146c7cbabe3de0c820f128c50c4c57",
+      "image_bytes": 190724,
+      "mask_bytes": 20220
+    },
+    {
+      "id": "slice_244",
+      "image": "D:\\MTLUnet\\images\\slice_244.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_244.png",
+      "image_sha256": "b013428787801522c1b04fd25f29f9d249e103931d36ae144baaf61ebd383401",
+      "mask_sha256": "40feb513602182d0a61390b5dd9daf0e81fbdf67623c2fd234a2a7b4288522de",
+      "image_bytes": 188195,
+      "mask_bytes": 20169
+    },
+    {
+      "id": "slice_245",
+      "image": "D:\\MTLUnet\\images\\slice_245.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_245.png",
+      "image_sha256": "48ffc9b2729ee1e26d4ec22189bda2a3550e14eb461f294857eb17903ccfbf5a",
+      "mask_sha256": "c121521b04c5861deaaad90bb512bf1b3b606d46f553684e77060272901580d3",
+      "image_bytes": 195449,
+      "mask_bytes": 20316
+    },
+    {
+      "id": "slice_246",
+      "image": "D:\\MTLUnet\\images\\slice_246.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_246.png",
+      "image_sha256": "4e3d0439e44b6a25aadbe576f8cf6eb55aef1cee283c93262bf36c2ba744d6e7",
+      "mask_sha256": "fc0cedb09f4f0cd0f3a8828a2fd8c61f405843c600d0bdfd178680bd6653fcbb",
+      "image_bytes": 191124,
+      "mask_bytes": 20234
+    },
+    {
+      "id": "slice_247",
+      "image": "D:\\MTLUnet\\images\\slice_247.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_247.png",
+      "image_sha256": "777b5fd574397510a7cd4e1259301fee965682d8fa70fc0cef7da4ebc2eea5db",
+      "mask_sha256": "761e8bae81569fcfdfdc650fb37b0c9a3c13aebdb1d89d4b7438a5115bda44c7",
+      "image_bytes": 191663,
+      "mask_bytes": 20147
+    },
+    {
+      "id": "slice_248",
+      "image": "D:\\MTLUnet\\images\\slice_248.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_248.png",
+      "image_sha256": "e8d2cdb2adf8c2cd107f81a05cf5ceaab72f7271ed8df21b74791fb7086037a3",
+      "mask_sha256": "f7628c981ab7b1069179842556fcc4973bc9a838161406b1c374ab4b71a95d8c",
+      "image_bytes": 193173,
+      "mask_bytes": 20002
+    },
+    {
+      "id": "slice_249",
+      "image": "D:\\MTLUnet\\images\\slice_249.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_249.png",
+      "image_sha256": "d394baf96bde03e0d6a73159520bb188f12212a44f217f48035223ed12724f4e",
+      "mask_sha256": "da756fca66165d1da63e30ceec528216590ccaab59824bc77d3f10336f322281",
+      "image_bytes": 191462,
+      "mask_bytes": 20046
+    },
+    {
+      "id": "slice_250",
+      "image": "D:\\MTLUnet\\images\\slice_250.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_250.png",
+      "image_sha256": "8ed042ca77e62a2d7cd1e42f916f0f1c151f1e8e5299f404d12138303f9d4af7",
+      "mask_sha256": "e153d0ce92865a2715f2689fcbdce84c1fbd9b4f40f4d5211805d2884631df3c",
+      "image_bytes": 194539,
+      "mask_bytes": 19935
+    },
+    {
+      "id": "slice_251",
+      "image": "D:\\MTLUnet\\images\\slice_251.png",
+      "mask": "D:\\MTLUnet\\masks\\slice_251.png",
+      "image_sha256": "9deb2a52d6949f665f77e4655905236f97a59933cfe8dd5834f77a2e5a806092",
+      "mask_sha256": "40d1c91509b791dfabe71c2dbceaa27d82d7e1741ad756d516b00ea268b4138f",
+      "image_bytes": 201135,
+      "mask_bytes": 20176
+    },
+    {
+      "id": "WX (1)",
+      "image": "D:\\MTLUnet\\images\\WX (1).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (1).png",
+      "image_sha256": "43b1dd4f6734e23af8239f4f9d62124c5e08eed8d90e2bbfdc7a964f369a3526",
+      "mask_sha256": "818bdd1fd7c858fcd233fc8ad3b5e6ead1664dece5e0b93aca7cf593cb8a3471",
+      "image_bytes": 257943,
+      "mask_bytes": 16592
+    },
+    {
+      "id": "WX (10)",
+      "image": "D:\\MTLUnet\\images\\WX (10).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (10).png",
+      "image_sha256": "6440c88858415e750b58881f310b0e358a94eabb4d8b7020337cf61ee205a2df",
+      "mask_sha256": "c1757677b2913367716b9e82b06bd853925ff00fd43a404093541a5efa8762dd",
+      "image_bytes": 17791,
+      "mask_bytes": 8736
+    },
+    {
+      "id": "WX (11)",
+      "image": "D:\\MTLUnet\\images\\WX (11).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (11).png",
+      "image_sha256": "49ee94ee6c1608c9d7c75c1f0ba3f7f0fe1524ddcddeba99b99d5352b14e74d7",
+      "mask_sha256": "23eac6582d3be6ae6328fd0f763b0590a0332a04a61af045d23c8efeadcd2be1",
+      "image_bytes": 17332,
+      "mask_bytes": 11092
+    },
+    {
+      "id": "WX (12)",
+      "image": "D:\\MTLUnet\\images\\WX (12).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (12).png",
+      "image_sha256": "737398ea800fd167f353f03c0036bc07072be975be060dbfe6e824477f22dacf",
+      "mask_sha256": "fc2bff12b615f09755a4237ffd6d08075a3f403979a3d88e6954b0c451444011",
+      "image_bytes": 14080,
+      "mask_bytes": 7666
+    },
+    {
+      "id": "WX (13)",
+      "image": "D:\\MTLUnet\\images\\WX (13).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (13).png",
+      "image_sha256": "de5c91133228876c308ccb6a9e4a3edb960b4d12be151c25358994444496996d",
+      "mask_sha256": "4ac0de26ba31c0776c578229fcd6e0acaf2ce719a1460409d0ca2e0fac2f2347",
+      "image_bytes": 15505,
+      "mask_bytes": 9811
+    },
+    {
+      "id": "WX (14)",
+      "image": "D:\\MTLUnet\\images\\WX (14).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (14).png",
+      "image_sha256": "ea057d3879b3593150f617cf0cd6d5bcbd5cf2d45a0025d82f86fd025e251ef8",
+      "mask_sha256": "31ac3157d19bdced8d8fe1f3256936a0013f477b2cd167b7b057e89cd0a9b1fa",
+      "image_bytes": 13080,
+      "mask_bytes": 8830
+    },
+    {
+      "id": "WX (15)",
+      "image": "D:\\MTLUnet\\images\\WX (15).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (15).png",
+      "image_sha256": "942dca323b44d58c151281d69fe93f5e0f987a0a209dbfa0696b276f0c094d63",
+      "mask_sha256": "75f98245026a1857452762b43e53fb67b5c1aa9522037f2ef1a69871042821d6",
+      "image_bytes": 17105,
+      "mask_bytes": 11565
+    },
+    {
+      "id": "WX (16)",
+      "image": "D:\\MTLUnet\\images\\WX (16).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (16).png",
+      "image_sha256": "dff7d8e4caf7494caf3d8dba6ba4723e7babbd768ee6bc614d1e8a0f09f46022",
+      "mask_sha256": "21cee208ceaa4235e7a66edc770efb536ac6a513dc0139853b3cdff466dba779",
+      "image_bytes": 16707,
+      "mask_bytes": 9308
+    },
+    {
+      "id": "WX (17)",
+      "image": "D:\\MTLUnet\\images\\WX (17).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (17).png",
+      "image_sha256": "03478ef50ed6a4260adda0e9ce8140676380acd941526791dc4f95d380768106",
+      "mask_sha256": "a66a1d75d795fd4050f0fb8603749adcabdc676909cdf9a7217fdec9f39467f7",
+      "image_bytes": 14819,
+      "mask_bytes": 10708
+    },
+    {
+      "id": "WX (18)",
+      "image": "D:\\MTLUnet\\images\\WX (18).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (18).png",
+      "image_sha256": "9e3165259ec0b605842e8e14f2854fec9d93960c68d78741bd79f2eb760b82ba",
+      "mask_sha256": "4074838cb5852423dd918f17fdce067b8490f1419a700216adb615e290c71890",
+      "image_bytes": 11441,
+      "mask_bytes": 7022
+    },
+    {
+      "id": "WX (19)",
+      "image": "D:\\MTLUnet\\images\\WX (19).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (19).png",
+      "image_sha256": "2e66c20414972a083aa717ea8b64c5970afb06e5588921534e468e2e43319a76",
+      "mask_sha256": "b79b99daf9740a46b135bc910b16b7472218f701c4bf41c7519cb99774ce0273",
+      "image_bytes": 9397,
+      "mask_bytes": 6660
+    },
+    {
+      "id": "WX (2)",
+      "image": "D:\\MTLUnet\\images\\WX (2).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (2).png",
+      "image_sha256": "70884bdf29327f3fa697d20240a77b351819710e39d44125ac1564901efb6d97",
+      "mask_sha256": "7c481c21e9b5c58de57e6209a5de39e8377f51b50c4fb538d9f86e24d2cfcdc0",
+      "image_bytes": 251162,
+      "mask_bytes": 17062
+    },
+    {
+      "id": "WX (20)",
+      "image": "D:\\MTLUnet\\images\\WX (20).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (20).png",
+      "image_sha256": "8a9854b60d28ad67b58230ff1e0e635da595db1dff91baad5454abd7aa56ad19",
+      "mask_sha256": "ff666eb11f4ca2e50cac3874520de2350fefa9fe9ac6599480e320588becfd96",
+      "image_bytes": 14411,
+      "mask_bytes": 9777
+    },
+    {
+      "id": "WX (21)",
+      "image": "D:\\MTLUnet\\images\\WX (21).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (21).png",
+      "image_sha256": "2402af7e0eb8e78d1fb6f07cc4e7a8de26e1cdf10e4be74722fd60f1a28808c6",
+      "mask_sha256": "4a51d7ebbe2f325367f081e7ff73a7c94e238d4ca77f2dabed2b5cee2b6ffff6",
+      "image_bytes": 15361,
+      "mask_bytes": 12645
+    },
+    {
+      "id": "WX (22)",
+      "image": "D:\\MTLUnet\\images\\WX (22).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (22).png",
+      "image_sha256": "2a5d323a436f3b39de0dfb687655a23468b37694259f0f83890355237c3403b0",
+      "mask_sha256": "aa8debd7a383ead038b7149ce634b0b65d56c28962b3f3e5b0613d26499b6339",
+      "image_bytes": 14701,
+      "mask_bytes": 11187
+    },
+    {
+      "id": "WX (23)",
+      "image": "D:\\MTLUnet\\images\\WX (23).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (23).png",
+      "image_sha256": "e3813c873f02713417332281fce4b971b95e112368d251fb59bf0cc4536d2309",
+      "mask_sha256": "8535124c1346f3669e2294ecf4351ff620a2411b2a51318279b613cb53d0bc99",
+      "image_bytes": 14156,
+      "mask_bytes": 10836
+    },
+    {
+      "id": "WX (24)",
+      "image": "D:\\MTLUnet\\images\\WX (24).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (24).png",
+      "image_sha256": "8c29fee6050de5f3bc3d8cb42053139875b5b113404b58ccf26cc4efadd0f5e0",
+      "mask_sha256": "3283c3c5841486e8fa658228b2b4b1ba77b818075576f294ca4e8b3b0d7abe41",
+      "image_bytes": 13455,
+      "mask_bytes": 10725
+    },
+    {
+      "id": "WX (25)",
+      "image": "D:\\MTLUnet\\images\\WX (25).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (25).png",
+      "image_sha256": "c3ddcd000ee980081d2766716d9c5e46c974d0815edced91ac65aca817c4f5c3",
+      "mask_sha256": "9aeed9ddd91638e433a318c8fc47cd7db901abb245be925ecaae3e38de91716a",
+      "image_bytes": 12520,
+      "mask_bytes": 10600
+    },
+    {
+      "id": "WX (26)",
+      "image": "D:\\MTLUnet\\images\\WX (26).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (26).png",
+      "image_sha256": "f28ac768b3fbf542f3f990df1ae21e39ebffa8a43df498851dfca8ded2574f0c",
+      "mask_sha256": "56c62ff1d07c5f3caf8f657136b49476e9232f5c5763b1923fac631047def477",
+      "image_bytes": 14012,
+      "mask_bytes": 11143
+    },
+    {
+      "id": "WX (27)",
+      "image": "D:\\MTLUnet\\images\\WX (27).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (27).png",
+      "image_sha256": "ced670a22298d727577e980ddafa76ea89debd5306612ccd7f61a492b2294eb2",
+      "mask_sha256": "2faa214bead21b5b64385c51162f57f61c0f1c95e21c33ffcc494d9b5dfe0442",
+      "image_bytes": 21840,
+      "mask_bytes": 12328
+    },
+    {
+      "id": "WX (28)",
+      "image": "D:\\MTLUnet\\images\\WX (28).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (28).png",
+      "image_sha256": "341434f4ba1eb7245e7c512773da878ad4661c90307d4973144212a012c08b22",
+      "mask_sha256": "6c27d02e3c947b3e1694790486cd9068bfcc99ded35d01cf744863a95a56bad3",
+      "image_bytes": 20818,
+      "mask_bytes": 11127
+    },
+    {
+      "id": "WX (29)",
+      "image": "D:\\MTLUnet\\images\\WX (29).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (29).png",
+      "image_sha256": "7af6f0e5f9890969eb2d17fefaff07cdcef610b3ecdb2855915cdbbe24563b88",
+      "mask_sha256": "0c31e9de779151fa5dfe7e48af2bd80a7280e1504eed296ff7cfef5d40afe637",
+      "image_bytes": 13595,
+      "mask_bytes": 7036
+    },
+    {
+      "id": "WX (3)",
+      "image": "D:\\MTLUnet\\images\\WX (3).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (3).png",
+      "image_sha256": "64a6e99b4e6f4a4fbade7d481efcf2bdd4229415c1a1cf8d009b0096f0cacd39",
+      "mask_sha256": "eeb99044f4825045dd7b8be8e0eb4656af3dd2dc05d12c39e52942a99c087a64",
+      "image_bytes": 255891,
+      "mask_bytes": 17999
+    },
+    {
+      "id": "WX (30)",
+      "image": "D:\\MTLUnet\\images\\WX (30).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (30).png",
+      "image_sha256": "1ad84e2a20e0527783e07886e919332bdde80b16b5d09416a6760b45e337a11f",
+      "mask_sha256": "3ba654b823b3030709d83e366059b38680a9cd9a409aba530f0e01253e35e791",
+      "image_bytes": 13707,
+      "mask_bytes": 7660
+    },
+    {
+      "id": "WX (31)",
+      "image": "D:\\MTLUnet\\images\\WX (31).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (31).png",
+      "image_sha256": "7e3b173ac201d78a8c726f13f9392d8142b3f214fe23ac07afd6092e91580260",
+      "mask_sha256": "b0ce605f9c0add71d8b4b1e1b2e64f335b8dc8ef91a094f6146f8f5c3570dca4",
+      "image_bytes": 67833,
+      "mask_bytes": 17165
+    },
+    {
+      "id": "WX (32)",
+      "image": "D:\\MTLUnet\\images\\WX (32).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (32).png",
+      "image_sha256": "3ba4190dec22f216edae68ac465e3d11425b91748a4b3bc19bc4cd22a4fa0129",
+      "mask_sha256": "ec5ddb02a47fe31e9c27e4359f8b7a601b78c0f9163ea109497583af9d5b9c7d",
+      "image_bytes": 211748,
+      "mask_bytes": 7438
+    },
+    {
+      "id": "WX (33)",
+      "image": "D:\\MTLUnet\\images\\WX (33).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (33).png",
+      "image_sha256": "8bd21939b4432bda425cbc6af6e0e5f780bc815ab04a7f395a5df5393deba059",
+      "mask_sha256": "559af4496cf11f6c7d4cd01086b7cfe8dadb60a2bcd39d248ebeb53f259a0b11",
+      "image_bytes": 246056,
+      "mask_bytes": 9571
+    },
+    {
+      "id": "WX (34)",
+      "image": "D:\\MTLUnet\\images\\WX (34).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (34).png",
+      "image_sha256": "6e5434bef245f56efa93e0dee12184deead596c876b5548b50d51430bac9c8b8",
+      "mask_sha256": "c0cdb76ea4c17892149ed588390af9284e7d46bd316d9228407276cffa0ffac0",
+      "image_bytes": 159708,
+      "mask_bytes": 8534
+    },
+    {
+      "id": "WX (35)",
+      "image": "D:\\MTLUnet\\images\\WX (35).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (35).png",
+      "image_sha256": "880b3294f7d04712f1e66bdd1a03e5d5f0c6e5a16eb46d5810c1e181d03400d4",
+      "mask_sha256": "3b5728c9e81d1c6391d6cbf72e06443ad92e079e104a21ccfd48e7fc8cea65c7",
+      "image_bytes": 170311,
+      "mask_bytes": 8536
+    },
+    {
+      "id": "WX (36)",
+      "image": "D:\\MTLUnet\\images\\WX (36).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (36).png",
+      "image_sha256": "bec383b43532761ee33e33ca1574f6ba344770f686cb2ae1f5c087cff81b8dc7",
+      "mask_sha256": "41151bb4d819d48e8e34dfd62c6cc67f79155c5b48554bef5ebbdab1125daf92",
+      "image_bytes": 163687,
+      "mask_bytes": 7706
+    },
+    {
+      "id": "WX (4)",
+      "image": "D:\\MTLUnet\\images\\WX (4).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (4).png",
+      "image_sha256": "4c35c9a6ca4a693dbbf255f0a77f0f2c0a3725b4bc11372e49b5b55f285151a9",
+      "mask_sha256": "38f0e22a9913331d56e06ff0592e3bf6916abd75135f34da1baa333586b1ffb2",
+      "image_bytes": 268072,
+      "mask_bytes": 17951
+    },
+    {
+      "id": "WX (5)",
+      "image": "D:\\MTLUnet\\images\\WX (5).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (5).png",
+      "image_sha256": "514c8ef5567b6426ea95013f308537bb4e7d3fc763527e3b43200a407a85bf95",
+      "mask_sha256": "0538e16c35e2809881a7cd4b4fa9a7420abffd1f391436778d1a5e50828d8d30",
+      "image_bytes": 13251,
+      "mask_bytes": 10598
+    },
+    {
+      "id": "WX (6)",
+      "image": "D:\\MTLUnet\\images\\WX (6).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (6).png",
+      "image_sha256": "6a16a5729f0e21c941df5603bcc2a9bfbada9a7514c20b15ca1eb9b97b553f64",
+      "mask_sha256": "a34ea01427b0f9e2bfbc7782692726c95003bb7aa5b97e9f82ddcc5e94dbb0c9",
+      "image_bytes": 14570,
+      "mask_bytes": 11331
+    },
+    {
+      "id": "WX (7)",
+      "image": "D:\\MTLUnet\\images\\WX (7).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (7).png",
+      "image_sha256": "1d69b4db6b6c292e2c2b7b9eab665c85390bfb69915335e7d3e53b63c89c712a",
+      "mask_sha256": "9b71d4ad19e2bc303ba49df9f9b494163c89c9d9c6a9e31970c3e81a45c117a5",
+      "image_bytes": 14633,
+      "mask_bytes": 9953
+    },
+    {
+      "id": "WX (8)",
+      "image": "D:\\MTLUnet\\images\\WX (8).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (8).png",
+      "image_sha256": "222385039382b391e7f8c776b9d5562606f568bb9e43faeebf58e5762958c544",
+      "mask_sha256": "cb830999ef5474d9cf0a3e7f3bed03623d1cca927fd7afe1bc9bd53a89213b1a",
+      "image_bytes": 337297,
+      "mask_bytes": 10641
+    },
+    {
+      "id": "WX (9)",
+      "image": "D:\\MTLUnet\\images\\WX (9).png",
+      "mask": "D:\\MTLUnet\\masks\\WX (9).png",
+      "image_sha256": "39e961d115d35850de7219aa7686c3967534e4bddd9490b4ec5d83a1e215211f",
+      "mask_sha256": "b8877267c5c11a759e304d97d1465c597d8ddf8deebf7b429ffe83ce0042b2d9",
+      "image_bytes": 16215,
+      "mask_bytes": 10800
+    }
+  ],
+  "pairs_sha256": "1726d315efad824ef4341f444f37495edceb6eb3512a7f139162668920bf54de",
+  "legacy_id_audit_nonbinding": {
+    "available": true,
+    "old_n": 296,
+    "old_unique": 296,
+    "overlap": 252,
+    "missing_legacy_count": 44,
+    "new_id_count": 98,
+    "missing_old_examples": [
+      "slice_252",
+      "slice_253",
+      "slice_254",
+      "slice_255",
+      "slice_256",
+      "slice_257",
+      "slice_258",
+      "slice_259"
+    ]
+  }
+}

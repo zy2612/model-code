@@ -1,0 +1,43 @@
+{
+  "description": "2026-12-11 two-module grouping; scientific statements preserved; one-entry A1->A2->A3->A4 with A3 reused by frozen Gate",
+  "components": {
+    "pure_unet.py": {
+      "output_sha256": "21ea201a33022a86d517a7df76cee5c2f23281805f28e2d7e789b6ea4f323c4d",
+      "bytes": 48097
+    },
+    "brc_geometry.py": {
+      "output_sha256": "c64a12cd89e7e67f40ca5742d3bab93537505bb0533793e474c813335d9fad9c",
+      "bytes": 349647
+    },
+    "rgbr_agcs.py": {
+      "output_sha256": "8f51e6ebb1afacbe5e11aca36fc2eee470383f410a9b4a21ebc93bc37dd307d9",
+      "bytes": 124271
+    },
+    "ccbr.py": {
+      "output_sha256": "98ae99364a9e18a11923c670452ee5d6c3455ce678f52ab4c76073d62b89251e",
+      "bytes": 83749
+    }
+  },
+  "group_component_ast_identity": {
+    "brc": {
+      "group": "brc_geometry.py",
+      "unchanged_source_AST_including_train_and_loss": true
+    },
+    "geometry": {
+      "group": "brc_geometry.py",
+      "unchanged_source_AST_including_train_and_loss": true
+    },
+    "rgbr": {
+      "group": "rgbr_agcs.py",
+      "unchanged_source_AST_including_train_and_loss": true
+    },
+    "agcs": {
+      "group": "rgbr_agcs.py",
+      "unchanged_source_AST_including_train_and_loss": true
+    }
+  },
+  "prior_provenance": "See October 20 original source SHA in ORIGINAL_PROVENANCE_SHA256.json",
+  "not_a_byte_identical_oct20_replay": true,
+  "stage4_uses_stage3_best_checkpoint": true,
+  "stage4_retrains_mother": false
+}
